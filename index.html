@@ -3,317 +3,575 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yuvaan Labs | Agent Notch, Hivelane and VedPatrika</title>
-<meta name="description" content="Independent software lab in India. Tools for coding agents, Vedic birth reports, and client work in AI agents, MCP servers and WhatsApp automation.">
+<title>Yuvaan Labs — Software built to be owned</title>
+<meta name="description" content="Independent software lab in India building native desktop tools for AI-first developers and deterministic consumer products — fast, local-first, one-time priced.">
 <link rel="canonical" href="https://yuvaanlabs.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuvaanlabs.com/">
-<meta property="og:title" content="Yuvaan Labs | Agent Notch, Hivelane and VedPatrika">
-<meta property="og:description" content="Independent software lab in India. Tools for coding agents, Vedic birth reports, and client work in AI agents, MCP servers and WhatsApp automation.">
+<meta property="og:title" content="Yuvaan Labs — Software built to be owned">
+<meta property="og:description" content="Independent software lab in India building native desktop tools for AI-first developers and deterministic consumer products.">
 <meta property="og:image" content="https://yuvaanlabs.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Yuvaan Labs logo with the line Build. Ship. Run.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@adityarya_ai">
 <meta name="twitter:image" content="https://yuvaanlabs.com/og.png">
-<meta name="theme-color" content="#101114">
+<meta name="theme-color" content="#0b0b0d">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preload" href="/fonts/inter-6ab57b19c6.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="/fonts/outfit-97312486bc.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/inter-6ab57b19c6.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/outfit-97312486bc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/newsreader-72c495d39d.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/jetbrains-mono-e2e5dab37c.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Yuvaan Labs","url":"https://yuvaanlabs.com/","logo":"https://yuvaanlabs.com/icon-512.png","email":"adityarya@yuvaanlabs.com","founder":{"@type":"Person","name":"Aditya Arya","url":"https://adityarya.dev/"},"sameAs":["https://github.com/adityarya24","https://x.com/adityarya_ai"]}</script>
 <style>
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/inter-b6db4a06c1.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2'); }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2'); }
+@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/outfit-97312486bc.woff2) format('woff2'); }
+@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/outfit-97312486bc.woff2) format('woff2'); }
+@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/outfit-97312486bc.woff2) format('woff2'); }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap; src: url(/fonts/newsreader-72c495d39d.woff2) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/jetbrains-mono-e2e5dab37c.woff2) format('woff2'); }
+
+:root {
+  --bg: #0b0b0d;
+  --panel: #111216;
+  --panel-2: #16181e;
+  --inset: #08090b;
+  --line: rgba(242, 230, 207, 0.085);
+  --line-2: rgba(242, 230, 207, 0.16);
+  --rim: rgba(242, 230, 207, 0.13);
+  --text: #f5f2eb;
+  --ivory: #f2e6cf;
+  --gold: #c9a45c;
+  --gold-soft: rgba(201, 164, 92, 0.13);
+  --muted: #a39e95;
+  --faint: #6f6b63;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --head: "Outfit", "Inter", system-ui, sans-serif;
+  --serif: "Newsreader", Georgia, serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: var(--bg); color-scheme: dark; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 400 15.5px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
 }
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 99;
+  opacity: 0.026;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--ivory); outline-offset: 3px; border-radius: 6px; }
+img, video { display: block; max-width: 100%; height: auto; }
+section[id], article[id] { scroll-margin-top: 80px; }
+
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 32px; }
+
+/* Navigation */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(11, 11, 13, 0.82);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+.nav .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; }
+.brand svg { width: 24px; height: 24px; fill: var(--ivory); }
+.brand-word {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  font: 500 18px/1 var(--head);
+  letter-spacing: -0.02em;
+}
+.brand-word span {
+  font: 400 10px/1 var(--mono);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.nav-links a { transition: color 0.15s; }
+.nav-links a:hover { color: var(--text); }
+.nav-cta {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(201, 164, 92, 0.38);
+  background: rgba(201, 164, 92, 0.08);
+  color: var(--ivory) !important;
   font-weight: 500;
-  font-display: swap;
-  src: url(/fonts/inter-b6db4a06c1.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  transition: border-color 0.15s, background 0.15s;
 }
-@font-face {
-  font-family: 'Inter';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+.nav-cta:hover { border-color: var(--ivory); background: rgba(201, 164, 92, 0.16); }
+.menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-right: -8px;
+  border: 0;
+  background: none;
+  cursor: pointer;
 }
-@font-face {
-  font-family: 'JetBrains Mono';
-  font-style: normal;
+.menu-btn svg { width: 20px; height: 20px; }
+.drawer {
+  display: none;
+  flex-direction: column;
+  padding: 8px 32px 18px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+.drawer a { padding: 12px 0; font-size: 15px; color: var(--muted); border-bottom: 1px solid var(--line); }
+.drawer a:last-child { border-bottom: 0; }
+
+/* Hero */
+.hero {
+  position: relative;
+  padding: 64px 0 68px;
+  border-bottom: 1px solid var(--line);
+  overflow: clip;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -140px;
+  right: 6%;
+  width: 640px;
+  height: 420px;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(201, 164, 92, 0.1), transparent 68%);
+}
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr);
+  gap: 56px;
+  align-items: center;
+}
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 11.5px/1 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+.kicker::before { content: ""; width: 18px; height: 1px; background: var(--gold); }
+.hero h1 {
+  font: 600 clamp(44px, 5.4vw, 68px)/1.02 var(--head);
+  letter-spacing: -0.036em;
+  color: var(--text);
+}
+.hero h1 em {
+  font-family: var(--serif);
+  font-style: italic;
   font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/jetbrains-mono-cc15da551e.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  color: var(--ivory);
+  letter-spacing: -0.02em;
 }
-@font-face {
-  font-family: 'JetBrains Mono';
-  font-style: normal;
+.hero-sub {
+  margin-top: 22px;
+  font-size: 16.5px;
+  line-height: 1.66;
+  color: var(--muted);
+  max-width: 48ch;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 9px;
+  font: 500 14.5px var(--sans);
+  border: 1px solid var(--line-2);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--text);
+  transition: transform 0.16s, border-color 0.16s, background 0.16s;
+  cursor: pointer;
+}
+.btn:hover { border-color: var(--gold); background: rgba(201, 164, 92, 0.07); transform: translateY(-1px); }
+.btn.solid {
+  background: var(--ivory);
+  color: #0b0b0d;
+  border-color: var(--ivory);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset, 0 12px 30px -14px rgba(242, 230, 207, 0.42);
+}
+.btn.solid:hover { background: #fff9ee; border-color: #fff9ee; color: #0b0b0d; }
+
+/* Hero Right: Studio Catalog Index (Zero visual duplication!) */
+.catalog {
+  background: linear-gradient(180deg, rgba(242, 230, 207, 0.04), var(--panel) 28%);
+  border: 1px solid var(--line-2);
+  border-radius: 16px;
+  box-shadow: inset 0 1px 0 var(--rim), 0 30px 60px -30px rgba(0, 0, 0, 0.8);
+  overflow: hidden;
+}
+.catalog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 20px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(8, 9, 11, 0.65);
+  font: 400 11px var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+.catalog-head .mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ivory);
+}
+.catalog-head svg { width: 13px; height: 13px; fill: var(--gold); }
+.catalog-row {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.16s;
+}
+.catalog-row:hover { background: rgba(242, 230, 207, 0.035); }
+.catalog-num {
+  font: 400 11.5px var(--mono);
+  color: var(--gold);
+}
+.catalog-title {
+  font: 500 16px/1.2 var(--head);
+  color: var(--text);
+}
+.catalog-row:hover .catalog-title { color: var(--ivory); }
+.catalog-sub {
+  margin-top: 3px;
+  font: 400 12.5px var(--sans);
+  color: var(--muted);
+}
+.catalog-meta {
+  text-align: right;
+  font: 400 11.5px var(--mono);
+  color: var(--faint);
+}
+.catalog-meta strong {
+  display: block;
+  color: var(--ivory);
   font-weight: 400;
-  font-display: swap;
-  src: url(/fonts/jetbrains-mono-e2e5dab37c.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  margin-bottom: 2px;
 }
-@font-face {
-  font-family: 'Outfit';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(/fonts/outfit-feaf43e855.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+.catalog-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 20px;
+  background: rgba(8, 9, 11, 0.45);
+  font: 400 12px var(--mono);
+  color: var(--faint);
+  transition: color 0.15s;
 }
-@font-face {
-  font-family: 'Outfit';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url(/fonts/outfit-97312486bc.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+.catalog-foot:hover { color: var(--ivory); }
+.catalog-foot span { color: var(--gold); }
+
+/* Sections */
+.section { padding: 80px 0; border-bottom: 1px solid var(--line); }
+.section:last-of-type { border-bottom: 0; }
+.sec-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 38px;
 }
-@font-face {
-  font-family: 'Outfit';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/fonts/outfit-feaf43e855.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+.sec-label {
+  font: 400 11.5px/1 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 11px;
 }
-@font-face {
-  font-family: 'Outfit';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/fonts/outfit-97312486bc.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+.sec-head h2 {
+  font: 600 clamp(28px, 3.6vw, 40px)/1.08 var(--head);
+  letter-spacing: -0.03em;
 }
-@font-face {
-  font-family: 'Outfit';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/fonts/outfit-feaf43e855.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+.sec-head p { color: var(--muted); font-size: 15.5px; max-width: 44ch; }
+
+/* Machined Cards */
+.card {
+  position: relative;
+  background: linear-gradient(180deg, rgba(242, 230, 207, 0.035), var(--panel) 30%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: inset 0 1px 0 rgba(242, 230, 207, 0.09);
+  overflow: hidden;
+  transition: border-color 0.2s;
 }
-@font-face {
-  font-family: 'Outfit';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/fonts/outfit-97312486bc.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s;
+  background: radial-gradient(440px circle at var(--mx, 50%) var(--my, 0%), rgba(201, 164, 92, 0.085), transparent 60%);
 }
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Yuvaan Labs","url":"https://yuvaanlabs.com/","logo":"https://yuvaanlabs.com/icon-512.png","slogan":"Build. Ship. Run.","email":"adityarya@yuvaanlabs.com","founder":{"@type":"Person","name":"Aditya Arya","url":"https://adityarya.dev/"},"sameAs":["https://github.com/adityarya24"]}</script>
-<style>
-  :root {
-    --bg: #101114;
-    --raise: #17181c;
-    --line: rgba(245, 243, 238, .08);
-    --line-2: rgba(245, 243, 238, .15);
-    --text: #f5f3ee;
-    --dim: #b4b0a8;
-    --faint: #8f8b83;
-    --gold: #c6a66a;
-    --gold-2: #e8d5af;
-    --head: "Outfit", "Inter", system-ui, sans-serif;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { background: var(--bg); }
-  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-  section[id], article[id] { scroll-margin-top: 80px; }
-  body { background: var(--bg); color: var(--text); font: 16px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
-  a { color: inherit; text-decoration: none; }
-  a:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 3px; border-radius: 6px; }
-  img { display: block; max-width: 100%; height: auto; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.card:hover { border-color: rgba(242, 230, 207, 0.2); }
+.card:hover::before { opacity: 1; }
 
-  /* nav */
-  .nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: rgba(16, 17, 20, .72); border-bottom: 1px solid var(--line); }
-  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  .brand { display: flex; align-items: center; gap: 10px; }
-  .brand .wm { display: flex; flex-direction: column; align-items: center; font: 500 19px/1 var(--head); letter-spacing: -.01em; }
-  .brand .wm small { font: 400 9.5px/1 var(--head); letter-spacing: .42em; margin: 4px -.42em 0 0; color: var(--gold); }
-  .brand svg { width: 28px; height: 28px; fill: var(--gold); }
-  .nav-links { display: flex; align-items: center; gap: 26px; font-size: 14px; color: var(--dim); }
-  .nav-links a:hover { color: var(--text); }
-  .menu-btn { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -10px; border: 0; background: none; color: var(--text); cursor: pointer; }
-  .menu-btn svg { width: 22px; height: 22px; }
-  .drawer { display: none; flex-direction: column; padding: 8px 24px 18px; border-top: 1px solid var(--line); }
-  .drawer a { padding: 12px 0; font-size: 16px; color: var(--dim); border-bottom: 1px solid var(--line); }
-  .drawer a:last-child { border-bottom: 0; }
-  .drawer a:hover { color: var(--text); }
-  .pill { padding: 7px 14px; border-radius: 999px; background: var(--text); color: var(--bg) !important; font-weight: 500; }
+.card-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font: 400 11.5px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+  margin-bottom: 14px;
+}
+.pill-tag {
+  color: var(--ivory);
+  background: var(--gold-soft);
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 10.5px;
+}
+.card h3 {
+  font: 600 28px/1.12 var(--head);
+  letter-spacing: -0.025em;
+  margin-bottom: 12px;
+}
+.card p { color: var(--muted); font-size: 15px; line-height: 1.65; max-width: 45ch; }
+.spec-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.spec-list span {
+  font: 400 12px var(--mono);
+  color: var(--ivory);
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--line);
+}
+.card-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 26px; }
+.card-cta a.go { display: inline-flex; align-items: center; gap: 6px; font: 500 14.5px var(--sans); color: var(--ivory); }
+.card-cta a.go:hover { color: var(--gold); }
+.card-cta a.sub-link { font-size: 14px; color: var(--muted); }
+.card-cta a.sub-link:hover { color: var(--text); }
 
-  /* hero */
-  .hero { position: relative; padding: 68px 0 0; text-align: center; overflow-x: clip; }
-  .hero::before {
-    content: ""; position: absolute; inset: -10% 0 auto; height: 900px; pointer-events: none;
-    background: radial-gradient(50% 40% at 50% 26%, rgba(201, 164, 92, .13), transparent 70%);
-  }
-  .hero h1 { position: relative; font: 600 clamp(40px, 6.6vw, 76px)/1.04 var(--head); letter-spacing: -.025em; max-width: 13em; margin: 0 auto; }
-  .hero .sub { position: relative; font-size: 19px; color: var(--dim); max-width: 34em; margin: 24px auto 0; }
-  .actions { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-  .btn { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 10px; font: 500 15px "Inter", sans-serif; border: 1px solid var(--line-2); }
-  .btn.solid { background: var(--text); color: var(--bg); border-color: var(--text); }
-  .btn { transition: transform .2s, box-shadow .2s, border-color .2s, background .2s; }
-  @media (prefers-reduced-motion: reduce) { .btn:hover, .tile .open:hover svg { transform: none !important; } }
-  .btn:hover { border-color: var(--gold-2); transform: translateY(-2px); box-shadow: 0 10px 24px -12px rgba(198, 166, 106, .55); }
-  .btn.solid:hover { background: #fff8ea; }
+/* Product 1: Agent Notch Full-Width Interactive Band */
+.feature-band {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
+  align-items: stretch;
+  margin-bottom: 20px;
+}
+.feature-copy {
+  padding: 38px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.notch-panel {
+  background: var(--inset);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+.notch-viewport {
+  position: relative;
+  flex: 1;
+  min-height: 320px;
+  background: #232145;
+  overflow: hidden;
+}
+.notch-viewport video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.notch-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line);
+  background: rgba(14, 15, 19, 0.96);
+}
+.mode-pills { display: flex; align-items: center; gap: 6px; }
+.mode-btn {
+  padding: 5px 11px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.02);
+  font: 400 12px var(--mono);
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.mode-btn:hover { color: var(--text); border-color: var(--line-2); }
+.mode-btn[aria-pressed="true"] {
+  background: var(--gold-soft);
+  border-color: rgba(201, 164, 92, 0.5);
+  color: var(--ivory);
+}
+.visual-cap { font: 400 11.5px var(--mono); color: var(--faint); }
 
+/* Product Pair (Hivelane + VedPatrika) */
+.product-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.product-card { display: flex; flex-direction: column; }
+.product-card .copy { padding: 30px 30px 24px; }
+.product-card .media { margin-top: auto; padding: 0 24px 24px; }
 
-  /* hero sign: a metal Y, lit from behind, that switches on and tilts toward the pointer */
-  .sign { position: relative; width: 210px; height: 218px; margin: 0 auto 40px; perspective: 700px; }
-  .sign::before { content: ""; position: absolute; inset: -70% -150%; background: radial-gradient(closest-side, rgba(232, 184, 106, .24), rgba(232, 184, 106, .06) 55%, transparent); pointer-events: none; }
-  .tilt { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
-  .tilt svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .tilt .glow { fill: #ffc56b; filter: blur(16px); opacity: .75; transform: translateZ(-26px) scale(1.04); }
-  .tilt .depth { fill: var(--d); }
-  .tilt .face { transform: translateZ(0); }
-  @media (prefers-reduced-motion: no-preference) {
-    .sign::before, .tilt .glow { animation: power 1.7s ease-out both, breathe 7s 1.7s ease-in-out infinite; }
-    @keyframes breathe { 50% { opacity: .62; } }
-    .tilt .face { animation: face 1.7s ease-out both; }
-    .hero h1, .hero .sub, .hero .actions { animation: rise .9s cubic-bezier(.2, .8, .2, 1) both; }
-    .hero h1 { animation-delay: .2s; } .hero .sub { animation-delay: .3s; } .hero .actions { animation-delay: .4s; } .caps { animation: rise .7s .5s cubic-bezier(.22, 1, .36, 1) both; }
-    @keyframes power { 0%, 28% { opacity: 0; } 31% { opacity: .9; } 35% { opacity: .1; } 44% { opacity: 1; } 48% { opacity: .5; } 100% { opacity: 1; } }
-    @keyframes face { 0%, 28% { filter: brightness(.22); } 31% { filter: brightness(1); } 35% { filter: brightness(.4); } 44% { filter: brightness(1.05); } 48% { filter: brightness(.8); } 100% { filter: brightness(1); } }
-    @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
-    .js .reveal { opacity: 0; transform: translateY(10px); transition: opacity .4s cubic-bezier(.22, 1, .36, 1), transform .4s cubic-bezier(.22, 1, .36, 1); transition-delay: var(--d, 0s); }
-    .js .reveal.in { opacity: 1; transform: none; }
-  }
-  @media (max-width: 520px) { .sign { width: 150px; height: 156px; } }
+.cli-box {
+  background: var(--inset);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  font: 400 12.5px/1.75 var(--mono);
+  color: #dfd8cb;
+}
+.cli-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--faint);
+}
+.cli-bar button {
+  padding: 2px 9px;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  font: 400 11px var(--mono);
+  color: var(--muted);
+  cursor: pointer;
+}
+.cli-bar button:hover { color: var(--ivory); border-color: var(--gold); }
+.cli-box pre { padding: 15px 16px; min-height: 196px; font: inherit; white-space: pre-wrap; overflow-x: auto; }
+.cli-box .cmd { color: var(--ivory); }
+.cli-box .dim { color: #8c877e; }
+.cli-box .ok { color: #54d69c; }
+.cli-box .accent { color: var(--gold); }
 
-  /* hero product capsules */
-  .caps { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 44px; padding-bottom: 24px; }
-  .caps a { display: inline-flex; align-items: center; gap: 9px; height: 40px; padding: 0 20px; border-radius: 999px; font: 500 15px var(--head); color: var(--gold-2);
-    border: 1px solid rgba(198, 166, 106, .45); background: linear-gradient(180deg, rgba(232, 213, 175, .12), rgba(198, 166, 106, .04)); box-shadow: inset 0 1px 0 rgba(255, 240, 210, .12), 0 0 18px -9px rgba(198, 166, 106, .4); transition: border-color .2s, color .2s, box-shadow .2s; }
-  .caps a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
-  .caps a:hover { color: var(--text); border-color: var(--gold-2); box-shadow: inset 0 1px 0 rgba(255, 240, 210, .2), 0 0 30px -6px rgba(198, 166, 106, .7); }
+.vp-shot {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  background: var(--inset);
+  aspect-ratio: 16 / 10;
+}
+.vp-shot img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 
-  .term { background: #100f0d; font: 13.5px/1.75 "JetBrains Mono", ui-monospace, monospace; color: #e8dcc4; }
-  .term .bar { display: flex; gap: 6px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
-  .term .bar i { width: 10px; height: 10px; border-radius: 50%; background: #2a2722; }
-  .term pre { padding: 16px 18px 44px; font: inherit; white-space: pre; overflow-x: auto; }
-  .term .p { color: var(--gold-2); }
-  .term .c { color: #6f685c; }
+/* In the Lab */
+.lab-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.lab-card { padding: 26px 26px 28px; }
+.lab-card h3 { font-size: 22px; margin-bottom: 10px; }
+.lab-card .status { color: var(--gold); font: 400 11px var(--mono); }
 
+/* Studio & Contact */
+.studio-split { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 24px; align-items: stretch; }
+.studio-box { padding: 36px; display: flex; flex-direction: column; justify-content: space-between; }
+.studio-box h3 { font-size: 26px; margin-bottom: 14px; }
+.studio-box p + p { margin-top: 12px; }
+.studio-box a.u { color: var(--ivory); border-bottom: 1px solid rgba(201, 164, 92, 0.45); padding-bottom: 1px; }
+.studio-box a.u:hover { border-color: var(--ivory); }
+.contact-box {
+  background: linear-gradient(155deg, rgba(201, 164, 92, 0.1), var(--panel) 50%);
+  border-color: rgba(201, 164, 92, 0.24);
+}
+.contact-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.copy-btn {
+  height: 42px;
+  padding: 0 14px;
+  border-radius: 9px;
+  border: 1px solid var(--line-2);
+  background: rgba(8, 9, 11, 0.6);
+  color: var(--muted);
+  font: 400 12.5px var(--mono);
+  cursor: pointer;
+}
+.copy-btn:hover { border-color: var(--gold); color: var(--ivory); }
 
-  /* sections */
-  section.block { padding: 120px 0 0; }
-  .head { max-width: 640px; margin-bottom: 48px; }
-  .head h2 { font: 600 clamp(30px, 4vw, 44px)/1.1 var(--head); letter-spacing: -.03em; }
-  .head p { color: var(--dim); font-size: 17px; margin-top: 14px; }
+/* Footer */
+footer { border-top: 1px solid var(--line); padding: 28px 0 42px; }
+footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13.5px;
+  color: var(--faint);
+}
+footer nav { display: flex; flex-wrap: wrap; gap: 22px; }
+footer nav a:hover { color: var(--ivory); }
 
-  /* products: bento, not three equal cards */
-  .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
-  .tile { position: relative; background: var(--raise); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; transition: border-color .2s; }
-  .tile:hover { border-color: var(--line-2); }
-  .tile .txt { padding: 28px 28px 24px; }
-  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 8px; vertical-align: 2px; background: var(--c); box-shadow: 0 0 10px rgba(198, 166, 106, .6); }
-  .tile .kind { font-size: 13px; color: var(--dim); }
-  .live { float: right; font: 600 11px var(--head); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-2); padding: 3px 9px; border-radius: 999px; border: 1px solid rgba(198, 166, 106, .4); background: rgba(198, 166, 106, .08); }
-  .tile h3 { font: 600 28px/1.15 var(--head); letter-spacing: -.02em; margin: 10px 0 8px; }
-  .tile p { color: var(--dim); max-width: 32em; }
-  .tile .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-  .tile .meta span { font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--text); }
-  .tile .open { display: inline-flex; align-items: center; gap: 6px; margin-top: 22px; padding: 6px 0; font-size: 14px; font-weight: 500; color: var(--c); }
-  .tile .open svg { width: 14px; height: 14px; transition: transform .2s; }
-  .tile .open:hover { color: var(--gold-2); }
-  .tile .open:hover svg { transform: translate(2px, -2px); }
-  .tile .pic { margin-top: auto; }
-  .tile { --c: var(--gold); background: linear-gradient(160deg, rgba(198, 166, 106, .07), var(--raise) 45%); }
-  .t-vp { grid-column: span 6; flex-direction: row; background: linear-gradient(120deg, rgba(198, 166, 106, .1), var(--raise) 55%); }
-  .t-vp .txt { flex: 1 1 42%; padding: 40px; align-self: center; }
-  .t-vp .pic { flex: 1 1 58%; margin: 32px 0 0; align-self: flex-end; }
-  .t-vp .pic img { border-radius: 12px 0 0 0; box-shadow: 0 0 0 1px var(--line-2); }
-  .t-an { grid-column: span 3; }
-  .t-an .pic { padding: 0 28px 28px; }
-  .t-an .pic img { border-radius: 16px; box-shadow: 0 0 0 1px var(--line-2); }
-  .t-ms { grid-column: span 3; }
-  .t-ms .pic { padding: 0 28px 28px; }
-  .t-ms .term { border-radius: 12px; box-shadow: 0 0 0 1px var(--line-2); }
-  .t-ms .term pre { padding-bottom: 18px; }
-  .t-ms .term .o { color: #b4b0a8; }
-  .t-ms .term .k { color: var(--gold-2); }
-
-  /* in the lab: smaller, quieter, no links */
-  .lab { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .lab .item { background: transparent; border: 1px dashed var(--line-2); border-radius: 18px; padding: 26px 26px 24px; }
-  .lab .kind { font-size: 13px; color: var(--faint); display: flex; align-items: center; gap: 8px; }
-  .lab .kind .wip { margin-left: auto; font-size: 12px; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--dim); }
-  .lab h3 { font: 600 22px/1.2 var(--head); letter-spacing: -.015em; margin: 12px 0 8px; }
-  .lab p { color: var(--dim); font-size: 15px; }
-
-  /* build, ship, run */
-  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .pillar { background: var(--raise); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
-  .pillar .num { font: 500 15px var(--head); color: var(--gold); }
-  .pillar h3 { font: 600 24px var(--head); letter-spacing: -.01em; margin: 14px 0 10px; }
-  .pillar p { color: var(--dim); font-size: 15px; }
-
-  /* founder */
-  .founder { display: block; text-align: center; background: var(--raise); border: 1px solid var(--line); border-radius: 22px; padding: 64px 40px; }
-  .founder blockquote { font: 500 clamp(24px, 3vw, 36px)/1.3 var(--head); letter-spacing: -.02em; max-width: 24em; margin: 0 auto; text-wrap: balance; }
-  .founder .from { font: 600 13px var(--head); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 22px; }
-  .founder .who { max-width: 40em; margin: 26px auto 0; text-align: right; color: var(--dim); font-size: 16px; }
-  .founder .who a { color: var(--text); border-bottom: 1px solid var(--line-2); }
-  .founder .who a:hover { border-color: var(--gold-2); }
-
-  /* cta */
-  .cta { text-align: center; padding: 140px 0 120px; position: relative; }
-  .cta::before { content: ""; position: absolute; inset: 0; background: radial-gradient(40% 50% at 50% 60%, rgba(201, 164, 92, .12), transparent 70%); pointer-events: none; }
-  .cta h2 { position: relative; font: 600 clamp(34px, 5vw, 56px)/1.08 var(--head); letter-spacing: -.035em; }
-  .cta p { position: relative; color: var(--dim); font-size: 17px; margin: 16px auto 0; max-width: 32em; }
-  .cta .actions { margin-top: 30px; }
-  .cta .mail { font-size: 14px; color: var(--faint); margin-top: 18px; }
-  .cta .copy { margin-left: 6px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line-2); background: none; color: var(--dim); font: 500 12px "Inter", sans-serif; cursor: pointer; }
-  .cta .copy:hover { color: var(--text); border-color: var(--gold-2); }
-  .cta .mail a { color: var(--dim); border-bottom: 1px solid var(--line-2); }
-  .cta .mail a:hover { color: var(--text); border-color: var(--gold-2); }
-
-  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; }
-  footer .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; font-size: 14px; color: var(--faint); }
-  footer nav { display: flex; gap: 20px; }
-  footer nav a:hover { color: var(--text); }
-
-  @media (max-width: 900px) {
-    .menu-btn { display: inline-flex; }
-    .nav-links a:not(.pill) { display: none; }
-    .nav.open .nav-links { flex-wrap: wrap; }
-    .nav.open .drawer { display: flex; }
-    .hero { padding-top: 72px; }
-    .t-vp { flex-direction: column; }
-    .t-vp .txt { padding: 28px; }
-    .t-vp .pic { margin: 0 0 0 28px; }
-    .t-an, .t-ms { grid-column: span 6; }
-    .lab { grid-template-columns: 1fr; }
-    .pillars { grid-template-columns: 1fr; }
-    .founder { padding: 40px 22px; }
-    section.block { padding-top: 88px; }
-    .cta { padding: 110px 0 90px; }
-  }
-  @media (max-width: 520px) {
-    .wrap { padding: 0 16px; }
-    .term { font-size: 11.5px; }
-  }
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .feature-band { grid-template-columns: 1fr; }
+  .notch-panel { border-left: 0; border-top: 1px solid var(--line); }
+  .product-pair, .lab-grid, .studio-split { grid-template-columns: 1fr; }
+  .sec-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
+@media (max-width: 780px) {
+  .menu-btn { display: inline-flex; }
+  .nav-links a { display: none; }
+  .nav.open .drawer { display: flex; }
+  .wrap { padding: 0 20px; }
+  .hero { padding: 42px 0 50px; }
+  .section { padding: 58px 0; }
+}
 </style>
   <script defer data-website-id="6p312f2t1g455f6y" src="https://analytics.yuvaanlabs.com/js/script.js"></script>
 </head>
@@ -321,109 +579,182 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Yuvaan Labs home">
+    <a class="brand" href="#top" aria-label="Yuvaan Labs home">
       <svg viewBox="28 28 200 208" aria-hidden="true"><path d="M28 36L112 120L112 236L80 204L80 172L28 120Z M126 124L222 28L222 108L126 204Z"/></svg>
-      <span class="wm">yuvaan<small>LABS</small></span>
+      <span class="brand-word">yuvaan <span>labs</span></span>
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#products">Products</a>
-      <a href="#approach">Approach</a>
-      <a href="#founder">Founder</a>
-      <a class="pill" href="#contact">Contact</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+      <a href="#lab">In the lab</a>
+      <a href="#studio">Studio</a>
+      <a class="nav-cta" href="#contact">Start a project</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
     </nav>
   </div>
-  <nav class="drawer" id="drawer" aria-label="Sections">
+  <nav class="drawer" id="drawer" aria-label="Mobile sections">
     <a href="#products">Products</a>
-    <a href="#approach">Approach</a>
-    <a href="#founder">Founder</a>
+    <a href="#lab">In the lab</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Start a project</a>
   </nav>
 </header>
 
-<main>
+<main id="top">
   <section class="hero">
     <div class="wrap">
-      <div class="sign" aria-hidden="true">
-        <div class="tilt">
-          <svg class="glow" viewBox="28 28 200 208"><path d="M28 36L112 120L112 236L80 204L80 172L28 120Z M126 124L222 28L222 108L126 204Z"/></svg>
-          <svg class="face" viewBox="28 28 200 208">
-            <defs>
-              <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#fbf3e2"/><stop offset=".32" stop-color="#e3c68c"/><stop offset=".5" stop-color="#f8efdc"/><stop offset=".74" stop-color="#b48c45"/><stop offset="1" stop-color="#ead4a4"/>
-              </linearGradient>
-              <linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="-40" y1="28" x2="60" y2="236">
-                <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-            <path d="M28 36L112 120L112 236L80 204L80 172L28 120Z M126 124L222 28L222 108L126 204Z" fill="url(#metal)"/>
-            <path d="M28 36L112 120L112 236L80 204L80 172L28 120Z M126 124L222 28L222 108L126 204Z" fill="url(#sheen)"/>
-          </svg>
+      <div class="hero-grid">
+        <div>
+          <p class="kicker">Independent software lab · India</p>
+          <h1>Software built to be <em>owned</em>, not rented.</h1>
+          <p class="hero-sub">We build fast, local-first desktop utilities for AI-first developers and deterministic consumer products. Small releases, transparent math, and one-time pricing where a subscription makes no sense.</p>
+          <div class="hero-actions">
+            <a class="btn solid" href="#products">See what we ship</a>
+            <a class="btn" href="#contact">Commission a build</a>
+          </div>
         </div>
-      </div>
-      <h1>Build. Ship. Run.</h1>
-      <p class="sub">Yuvaan Labs is an independent software lab in India. We build our own products, ship them to real users, and build AI agents for clients.</p>
-      <div class="actions">
-        <a class="btn solid" href="#products">See our products</a>
-        <a class="btn" href="#contact">Start a project</a>
-      </div>
 
-      <nav class="caps" aria-label="Our products">
-        <a href="#vedpatrika">VedPatrika</a>
-        <a href="#agent-notch">Agent Notch</a>
-        <a href="#hivelane">Hivelane</a>
-      </nav>
+        <aside class="catalog" aria-label="Product catalog index">
+          <div class="catalog-head">
+            <span class="mark"><svg viewBox="28 28 200 208" aria-hidden="true"><path d="M28 36L112 120L112 236L80 204L80 172L28 120Z M126 124L222 28L222 108L126 204Z"/></svg> Catalog · 2026</span>
+            <span>3 Live · 3 In lab</span>
+          </div>
+
+          <a class="catalog-row" href="#agent-notch">
+            <span class="catalog-num">01</span>
+            <div>
+              <div class="catalog-title">Agent Notch</div>
+              <div class="catalog-sub">Live AI quota &amp; tool approvals on your screen edge</div>
+            </div>
+            <div class="catalog-meta"><strong>Win · Mac</strong>Free / $4.99</div>
+          </a>
+
+          <a class="catalog-row" href="#hivelane">
+            <span class="catalog-num">02</span>
+            <div>
+              <div class="catalog-title">Hivelane</div>
+              <div class="catalog-sub">Local multi-agent worktree router &amp; handoff</div>
+            </div>
+            <div class="catalog-meta"><strong>v1.1.7</strong>$29 once</div>
+          </a>
+
+          <a class="catalog-row" href="#vedpatrika">
+            <span class="catalog-num">03</span>
+            <div>
+              <div class="catalog-title">VedPatrika</div>
+              <div class="catalog-sub">Hindi &amp; English Vedic reports on NASA JPL math</div>
+            </div>
+            <div class="catalog-meta"><strong>India</strong>₹299 report</div>
+          </a>
+
+          <a class="catalog-foot" href="#lab">
+            <div>In the lab: <span>Dextat · Deskter · Rawmatic</span></div>
+            <div>↓</div>
+          </a>
+        </aside>
+      </div>
     </div>
   </section>
 
-  <section class="block" id="products">
+  <section class="section" id="products">
     <div class="wrap">
-      <div class="head">
-        <h2>Three products, all live.</h2>
-        <p>A Vedic report service in Hindi and English, and two tools for people who run coding agents every day.</p>
+      <div class="sec-head">
+        <div>
+          <p class="sec-label">Shipped products</p>
+          <h2>Built for daily use. Live today.</h2>
+        </div>
+        <p>Two local-first tools for people running coding agents all day, and one deterministic Vedic astrology product for Indian families.</p>
       </div>
 
-      <div class="bento">
-        <article class="tile t-vp" id="vedpatrika">
-          <div class="txt">
-            <div class="kind"><span class="dot"></span>Consumer, India<span class="live">Live</span></div>
-            <h3>VedPatrika</h3>
-            <p>Vedic birth reports in Hindi and English. Every conclusion is printed with the reason behind it, so a family can check the work.</p>
-            <div class="meta"><span>₹299 Janma Patrika</span><span>Swiss Ephemeris</span><span>PDF on WhatsApp and email</span></div>
-            <a class="open" href="https://vedpatrika.in">Visit vedpatrika.in <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      <article class="card feature-band" id="agent-notch">
+        <div class="feature-copy">
+          <div class="card-eyebrow">
+            <span>Windows &amp; macOS</span>
+            <span class="pill-tag">Free OSS / Pro $4.99</span>
           </div>
-          <div class="pic"><img src="assets/vedpatrika.webp" width="1280" height="800" alt="The VedPatrika home page in Hindi, offering the Janma Patrika at ₹299" loading="lazy"></div>
-        </article>
-
-        <article class="tile t-an" id="agent-notch">
-          <div class="txt">
-            <div class="kind"><span class="dot"></span>Windows and Mac app<span class="live">Live</span></div>
-            <h3>Agent Notch</h3>
-            <p>A slim notch on the edge of your screen showing live quota for Claude Code, Codex, Gemini, Cursor, Grok and OpenCode.</p>
-            <div class="meta"><span>Free and open source</span><span>Pro: click-to-terminal</span></div>
-            <a class="open" href="/agent-notch/">See Agent Notch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <h3>Agent Notch</h3>
+          <p>A live instrument strip on your taskbar, screen edge, or Mac camera notch. Watch quota across Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode — and approve or deny agent tool calls without losing focus.</p>
+          <div class="spec-list">
+            <span>Taskbar · Side · Top</span>
+            <span>Allow / Deny prompts</span>
+            <span>Click-to-terminal</span>
+            <span>One-time Pro license</span>
           </div>
-          <div class="pic"><img src="assets/agent-notch.webp" width="600" height="440" alt="Agent Notch showing Codex at 24% of its session limit" loading="lazy"></div>
-        </article>
+          <div class="card-cta">
+            <a class="btn solid" href="/agent-notch/">Explore Agent Notch</a>
+            <a class="sub-link" href="/agent-notch/download/">Download Pro ↗</a>
+          </div>
+        </div>
 
-        <article class="tile t-ms" id="hivelane">
-          <div class="txt">
-            <div class="kind"><span class="dot"></span>CLI for coding agents<span class="live">Live</span></div>
+        <div class="notch-panel">
+          <div class="notch-viewport">
+            <video id="notchVideo" autoplay muted loop playsinline poster="/assets/notch-poster.jpg" aria-label="Agent Notch Pro native demo showing Taskbar, Side, and Top notch modes">
+              <source src="/assets/notch-modes.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="notch-controls">
+            <div class="mode-pills" role="group" aria-label="Jump to Agent Notch display mode">
+              <button class="mode-btn" type="button" data-seek="0" aria-pressed="true">Taskbar</button>
+              <button class="mode-btn" type="button" data-seek="5" aria-pressed="false">Side</button>
+              <button class="mode-btn" type="button" data-seek="10" aria-pressed="false">Top</button>
+              <button class="mode-btn" type="button" id="videoToggle" aria-label="Pause video">Ⅱ</button>
+            </div>
+            <span class="visual-cap">Native UI · Sample data</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="product-pair">
+        <article class="card product-card" id="hivelane">
+          <div class="copy">
+            <div class="card-eyebrow">
+              <span>Windows · macOS · Linux</span>
+              <span class="pill-tag">v1.1.7 · Local-first</span>
+            </div>
             <h3>Hivelane</h3>
-            <p>Air traffic control for your coding agents. The agent you talk to stays in charge, Hivelane routes each task to the agent that fits it, and hands the work on when a seat runs low.</p>
-            <div class="meta"><span>7-day trial, no card</span><span>Runs on your machine</span></div>
-            <a class="open" href="/hivelane/">See Hivelane <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            <p>Coordinates multiple coding agents across isolated git worktrees with one shared memory — and hands the job over cleanly when a seat runs low on quota.</p>
+            <div class="spec-list">
+              <span>7-day free trial</span>
+              <span>$29 one-time</span>
+              <span>Runs on your machine</span>
+            </div>
+            <div class="card-cta">
+              <a class="go" href="/hivelane/">Explore Hivelane ↗</a>
+              <a class="sub-link" href="/hivelane/download/">Download</a>
+            </div>
           </div>
-          <div class="pic">
-            <div class="term" role="img" aria-label="Example of hivelane resume handing a paused Claude task to Codex">
-              <div class="bar"><i></i><i></i><i></i></div>
-<pre><span class="p">$</span> hivelane resume
-<span class="o">Paused task: claude seat at 91%
-Can take over:
-  1) codex (48% free)
-  2) grok (usage unknown)
-  3) cursor (usage unknown)</span>
-<span class="p">?</span> Continue with which agent? 1
-<span class="k">Started codex as job 20261014122508-6783ab</span></pre>
+          <div class="media">
+            <div class="cli-box" id="hivelaneCli">
+              <div class="cli-bar">
+                <span>hivelane · local worktree handoff</span>
+                <button type="button" id="cliReplay">↻ Replay</button>
+              </div>
+              <pre id="cliOutput" aria-label="Hivelane handing a paused Claude task over to Codex"></pre>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product-card" id="vedpatrika">
+          <div class="copy">
+            <div class="card-eyebrow">
+              <span>Consumer · India</span>
+              <span class="pill-tag">Hindi &amp; English</span>
+            </div>
+            <h3>VedPatrika</h3>
+            <p>Vedic birth reports built on NASA JPL ephemeris calculations. Every conclusion prints the planetary math behind it — Janma Patrika, Kundli Milan, and Varshphal delivered digitally on WhatsApp and email.</p>
+            <div class="spec-list">
+              <span>₹299 Janma Patrika</span>
+              <span>NASA JPL ephemeris</span>
+              <span>WhatsApp &amp; email PDF</span>
+            </div>
+            <div class="card-cta">
+              <a class="go" href="https://vedpatrika.in">Visit vedpatrika.in ↗</a>
+            </div>
+          </div>
+          <div class="media">
+            <div class="vp-shot">
+              <img src="/assets/vedpatrika.webp" width="1280" height="800" alt="VedPatrika home page in Hindi offering the Janma Patrika at ₹299" loading="lazy">
             </div>
           </div>
         </article>
@@ -431,159 +762,214 @@ Can take over:
     </div>
   </section>
 
-  <section class="block" id="lab">
+  <section class="section" id="lab">
     <div class="wrap">
-      <div class="head">
-        <h2>In the lab.</h2>
-        <p>What we are building next. Not released yet, so there is nothing to download.</p>
-      </div>
-      <div class="lab">
-        <article class="item">
-          <div class="kind">Windows, MCP server<span class="wip">In progress</span></div>
-          <h3>Deskter</h3>
-          <p>Lets a coding agent see and use the Windows desktop, with checks before every click and a hard block on password managers.</p>
-        </article>
-        <article class="item">
-          <div class="kind">Resume tool<span class="wip">In progress</span></div>
-          <h3>DropCV</h3>
-          <p>One reviewed master profile, then a one-page resume for each job, where every line traces back to a fact you wrote.</p>
-        </article>
-        <article class="item">
-          <div class="kind">Video tool<span class="wip">In progress</span></div>
-          <h3>Beatreel</h3>
-          <p>Raw clips and a song become a beat-synced 9:16 reel. The footage is analysed on your machine and never uploaded.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="approach">
-    <div class="wrap">
-      <div class="head">
-        <h2>How we work.</h2>
-        <p>One small team of people and coding agents, and the same three steps for every product.</p>
-      </div>
-      <div class="pillars">
-        <div class="pillar">
-          <span class="num">01</span>
-          <h3>Build</h3>
-          <p>Coding agents write and test the code. A person reviews every change before it is merged.</p>
-        </div>
-        <div class="pillar">
-          <span class="num">02</span>
-          <h3>Ship</h3>
-          <p>Products go out early and improve in small releases, guided by what customers actually ask for.</p>
-        </div>
-        <div class="pillar">
-          <span class="num">03</span>
-          <h3>Run</h3>
-          <p>Payments, delivery, the support inbox and the servers are ours to keep running. Agents draft, a person approves.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="founder">
-    <div class="wrap">
-      <div class="founder">
+      <div class="sec-head">
         <div>
-          <p class="from">From the founder</p>
-          <blockquote>“Different industries taught me the same lesson: understand people first, then build what they actually need.”</blockquote>
-          <p class="who">— <a href="https://adityarya.dev/">Aditya Arya</a></p>
+          <p class="sec-label">In the lab</p>
+          <h2>Next on the bench.</h2>
         </div>
+        <p>Active internal builds. We ship publicly only when the software is fast, reliable, and ready to support.</p>
+      </div>
+
+      <div class="lab-grid">
+        <article class="card lab-card">
+          <div class="card-eyebrow">
+            <span>Rust · Win &amp; Mac</span>
+            <span class="status">Private beta</span>
+          </div>
+          <h3>Dextat</h3>
+          <p>Native hardware telemetry, storage hygiene, zero-extract ZIP X-ray, and developer cache cleanup inside a lightweight tray HUD.</p>
+        </article>
+
+        <article class="card lab-card">
+          <div class="card-eyebrow">
+            <span>Windows · MCP Server</span>
+            <span class="status">In progress</span>
+          </div>
+          <h3>Deskter</h3>
+          <p>Desktop vision and control for coding agents, with pre-click staleness checks, action leases, and a hard block on password managers.</p>
+        </article>
+
+        <article class="card lab-card">
+          <div class="card-eyebrow">
+            <span>Local Video · Offline</span>
+            <span class="status">In progress</span>
+          </div>
+          <h3>Rawmatic</h3>
+          <p>Drop in raw clips and a track to get a beat-synced 9:16 edit locally on your machine. Footage stays on your drive and never uploads.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="cta" id="contact">
+  <section class="section" id="studio">
     <div class="wrap">
-      <h2>Have something for us to build?</h2>
-      <p>We take a few client projects at a time: AI agents, MCP servers and WhatsApp automation. Tell us what you want to build, your timeline and your budget range.</p>
-      <div class="actions">
-        <a class="btn solid" href="mailto:adityarya@yuvaanlabs.com?subject=Project%20for%20Yuvaan%20Labs">Start a project</a>
+      <div class="studio-split">
+        <div class="card studio-box">
+          <div>
+            <p class="sec-label">The studio</p>
+            <h3>Small team, sharp software.</h3>
+            <p>Yuvaan Labs is an independent proprietorship in India led by <a class="u" href="https://adityarya.dev/">Aditya Arya</a>. Every product begins as a tool we needed ourselves, ships early in tight releases, and stays maintained by the builder who wrote it.</p>
+            <p>We favor native binaries, local-first workflows, deterministic engines over black boxes, and one-time licenses wherever a monthly subscription makes no sense.</p>
+          </div>
+        </div>
+
+        <div class="card studio-box contact-box" id="contact">
+          <div>
+            <p class="sec-label">Work with us</p>
+            <h3>Select client builds.</h3>
+            <p>Alongside our own products, we take on a small number of focused client engagements — AI agent workflows, MCP servers, and WhatsApp automation.</p>
+            <p>Send a short note with what you're building, your timeline, and rough budget.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn solid" href="mailto:adityarya@yuvaanlabs.com?subject=Project%20for%20Yuvaan%20Labs">adityarya@yuvaanlabs.com</a>
+            <button class="copy-btn" type="button" data-copy="adityarya@yuvaanlabs.com">Copy</button>
+            <a class="btn" href="https://cal.com/adityarya24/project-discussion">Book a call</a>
+          </div>
+        </div>
       </div>
-      <p class="mail">Opens your email app. Or write to <a href="mailto:adityarya@yuvaanlabs.com">adityarya@yuvaanlabs.com</a> <button class="copy" type="button" data-copy="adityarya@yuvaanlabs.com">Copy</button></p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Yuvaan Labs, a proprietorship registered in India. Build, ship, run.</span>
+    <span>© 2026 Yuvaan Labs · Registered proprietorship in India</span>
     <nav aria-label="Footer">
       <a href="https://github.com/adityarya24">GitHub</a>
+      <a href="https://x.com/adityarya_ai">X</a>
       <a href="https://adityarya.dev/">adityarya.dev</a>
+      <a href="/llms.txt">llms.txt</a>
     </nav>
   </div>
 </footer>
+
 <script>
-  // Small-screen menu and copy-email button.
-  (function () {
-    var nav = document.querySelector('.nav'), btn = document.querySelector('.menu-btn');
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Mobile nav
+  var nav = document.querySelector('.nav'), btn = document.querySelector('.menu-btn');
+  if (btn) {
     btn.addEventListener('click', function () {
-      var open = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', open);
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
     });
-    document.querySelectorAll('.drawer a').forEach(function (a) {
-      a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
-    });
-    var copy = document.querySelector('.copy');
+  }
+  document.querySelectorAll('.drawer a').forEach(function (a) {
+    a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); });
+  });
+
+  // Copy email
+  var copy = document.querySelector('.copy-btn');
+  if (copy) {
     copy.addEventListener('click', function () {
       navigator.clipboard.writeText(copy.dataset.copy).then(function () {
-        copy.textContent = 'Copied'; setTimeout(function () { copy.textContent = 'Copy'; }, 1600);
+        copy.textContent = 'Copied';
+        setTimeout(function () { copy.textContent = 'Copy'; }, 1600);
       });
     });
-  })();
+  }
 
-  // Reveal sections as they scroll into view.
-  (function () {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
-    document.documentElement.classList.add('js');
-    var els = document.querySelectorAll('.block .head, .pillar, .tile, .lab .item, .founder, .cta .wrap');
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px 10% 0px' });
-    els.forEach(function (el) {
-      el.classList.add('reveal');
-      var sib = el.parentElement.children, i = Array.prototype.indexOf.call(sib, el);
-      if (el.classList.contains('pillar') || el.classList.contains('tile')) el.style.setProperty('--d', (i % 3) * .06 + 's');
-      io.observe(el);
+  // Subtle hover light on machined cards (only on mouse move)
+  if (!reduce) {
+    document.querySelectorAll('.card').forEach(function (card) {
+      card.addEventListener('pointermove', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        var r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
     });
-  })();
+  }
 
-  // Extrude the sign: stacked copies behind the face give it real depth when it tilts.
-  (function () {
-    var tilt = document.querySelector('.tilt'); if (!tilt) return;
-    var face = tilt.querySelector('.face'), path = face.querySelector('path').getAttribute('d');
-    for (var i = 1; i <= 10; i++) {
-      var d = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      d.setAttribute('viewBox', '28 28 200 208'); d.setAttribute('class', 'depth');
-      d.innerHTML = '<path d="' + path + '"/>';
-      d.style.transform = 'translateZ(' + (-i * 1.4) + 'px)';
-      d.style.setProperty('--d', 'hsl(38 ' + (48 - i * 2) + '% ' + (34 - i * 2) + '%)');
-      tilt.insertBefore(d, face);
+  // Agent Notch video mode switcher (0s Taskbar, 5s Side, 10s Top)
+  var video = document.getElementById('notchVideo');
+  var modeBtns = document.querySelectorAll('.mode-btn[data-seek]');
+  var toggleBtn = document.getElementById('videoToggle');
+  var userPaused = reduce;
+  if (reduce && video) video.pause();
+
+  function syncVideoUI() {
+    if (!video) return;
+    var idx = Math.floor((video.currentTime || 0) / 5) % 3;
+    modeBtns.forEach(function (b, i) { b.setAttribute('aria-pressed', i === idx ? 'true' : 'false'); });
+    if (toggleBtn) {
+      toggleBtn.textContent = video.paused ? '▶' : 'Ⅱ';
+      toggleBtn.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
     }
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var sheen = document.getElementById('sheen'), hero = document.querySelector('.hero'), moved = false;
-    function set(x, y) { // x, y in -1..1
-      tilt.style.setProperty('--ry', (x * 22) + 'deg');
-      tilt.style.setProperty('--rx', (-y * 16) + 'deg');
-      var o = 60 + x * 140;
-      sheen.setAttribute('x1', o - 100); sheen.setAttribute('x2', o);
-    }
-    hero.addEventListener('pointermove', function (e) {
-      if (e.pointerType !== 'mouse') return;
-      moved = true;
-      var r = tilt.getBoundingClientRect();
-      set(Math.max(-1, Math.min(1, (e.clientX - r.left - r.width / 2) / 420)),
-          Math.max(-1, Math.min(1, (e.clientY - r.top - r.height / 2) / 320)));
+  }
+  if (video) {
+    ['timeupdate', 'play', 'pause'].forEach(function (ev) { video.addEventListener(ev, syncVideoUI); });
+    modeBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        video.currentTime = parseFloat(b.dataset.seek) + 0.05;
+        if (!userPaused) video.play().catch(syncVideoUI);
+        syncVideoUI();
+      });
     });
-    hero.addEventListener('pointerleave', function () { moved = false; });
-    var t0 = performance.now();
-    (function idle(t) { // slow sway when nobody is steering it, so phones see the metal move too
-      if (!moved) { var k = (t - t0) / 1000; set(Math.sin(k * .55) * .55, Math.sin(k * .4) * .25); }
-      requestAnimationFrame(idle);
-    })(t0);
-  })();
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', function () {
+        userPaused = !video.paused;
+        if (userPaused) video.pause(); else video.play().catch(syncVideoUI);
+      });
+    }
+    syncVideoUI();
+  }
+
+  // Hivelane interactive CLI replay (runs once when scrolled into view, or on Replay click)
+  var cliOut = document.getElementById('cliOutput');
+  var cliRunId = 0;
+  var cliLines = [
+    { cls: 'cmd', text: '$ hivelane agents --routable\n', type: true },
+    { cls: 'dim', text: 'claude   seat=91%  status=low-quota\n' },
+    { cls: 'ok',  text: 'codex    seat=52%  routable=yes\n' },
+    { cls: 'ok',  text: 'cursor   ready     routable=yes\n' },
+    { cls: 'ok',  text: 'grok     ready     routable=yes\n\n' },
+    { cls: 'cmd', text: '$ hivelane handoff --to codex\n', type: true },
+    { cls: 'dim', text: 'Syncing shared memory + worktree feat/auth...\n' },
+    { cls: 'accent', text: '✓ Handed off cleanly. Codex resumed at step 4/6.\n' }
+  ];
+  function playCLI() {
+    if (!cliOut) return;
+    var id = ++cliRunId;
+    cliOut.textContent = '';
+    var i = 0;
+    function nextLine() {
+      if (id !== cliRunId || i >= cliLines.length) return;
+      var item = cliLines[i++];
+      var span = document.createElement('span');
+      span.className = item.cls;
+      cliOut.appendChild(span);
+      if (item.type && !reduce) {
+        var c = 0;
+        (function tick() {
+          if (id !== cliRunId) return;
+          span.textContent += item.text[c++];
+          if (c < item.text.length) setTimeout(tick, 18);
+          else setTimeout(nextLine, 180);
+        })();
+      } else {
+        span.textContent = item.text;
+        setTimeout(nextLine, reduce ? 0 : 110);
+      }
+    }
+    nextLine();
+  }
+  var replayBtn = document.getElementById('cliReplay');
+  if (replayBtn) replayBtn.addEventListener('click', playCLI);
+
+  var cliBox = document.getElementById('hivelaneCli');
+  if (cliBox && 'IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { playCLI(); io.disconnect(); }
+    }, { threshold: 0.35 });
+    io.observe(cliBox);
+  } else {
+    playCLI();
+  }
+})();
 </script>
 </body>
 </html>

@@ -1,16 +1,21 @@
 # Yuvaan Labs
 
-> Yuvaan Labs is an independent software lab in India run by Aditya Arya. It builds developer tools for people who run several AI coding agents (Agent Notch, Hivelane) and VedPatrika, a Vedic astrology site. It also builds AI agents for clients.
+> Yuvaan Labs is an independent software lab in India run by Aditya Arya (https://adityarya.dev/). It builds local-first desktop utilities for people who run AI coding agents (Agent Notch, Hivelane) and VedPatrika, a bilingual Vedic astrology product powered by NASA JPL ephemeris calculations. It also takes on select client builds in AI agents, MCP servers, and WhatsApp automation.
 
-Contact: support@yuvaanlabs.com. Products are sold as one-time payments, not subscriptions.
+Contact: adityarya@yuvaanlabs.com (product support: support@yuvaanlabs.com). Products are priced as one-time licenses or one-time reports where possible, not subscriptions.
 
-## Products
-- [Agent Notch](https://yuvaanlabs.com/agent-notch/): live quota for Claude Code, Codex, Gemini, Cursor, Grok and OpenCode in a slim notch on the edge of the Windows screen, or around the camera notch on a Mac. Free version: Windows 10 and 11, open source (MIT). Pro runs on Windows and Macs with Apple silicon, and is $4.99 one-time for the first 100 buyers, then $8.99, and adds click-to-terminal.
+## Shipped products
+- [Agent Notch](https://yuvaanlabs.com/agent-notch/): live usage quota and Allow/Deny tool prompts for Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode on your Windows taskbar/screen edge or around the Mac camera notch. Free version: Windows 10 and 11, open source (MIT). Pro runs on Windows and macOS (Apple silicon), priced at $4.99 one-time for early buyers ($8.99 regular), and adds click-to-terminal, taskbar mode, and Allow/Deny prompts.
 - [Agent Notch install guide for agents](https://yuvaanlabs.com/agent-notch/install.md): steps a coding agent can follow to install Agent Notch.
 - [Agent Notch changelog](https://yuvaanlabs.com/agent-notch/changelog/)
-- [AI coding agent usage limits](https://yuvaanlabs.com/agent-notch/limits/): how Claude Code, Codex and Antigravity limits work and how to check each ([Claude Code](https://yuvaanlabs.com/agent-notch/limits/claude-code/), [Codex](https://yuvaanlabs.com/agent-notch/limits/codex/), [Antigravity](https://yuvaanlabs.com/agent-notch/limits/antigravity/)).
-- [Hivelane](https://yuvaanlabs.com/hivelane/): routes tasks to Claude Code, Codex or Cursor, runs workers in their own git worktrees, hands work on when a seat runs low and keeps one shared memory. Local-first. Windows, Linux and macOS (Apple silicon). 7-day trial, no card; Founders Edition is $29 one-time for the first 100 buyers, then $49.
-- [VedPatrika](https://vedpatrika.in/): Vedic astrology in Hindi and English: free kundli tools and a paid Janma Patrika report.
+- [AI coding agent usage limits](https://yuvaanlabs.com/agent-notch/limits/): how Claude Code, Codex, and Antigravity limits work and how to check each ([Claude Code](https://yuvaanlabs.com/agent-notch/limits/claude-code/), [Codex](https://yuvaanlabs.com/agent-notch/limits/codex/), [Antigravity](https://yuvaanlabs.com/agent-notch/limits/antigravity/)).
+- [Hivelane](https://yuvaanlabs.com/hivelane/): local-first coordinator for coding agents across isolated git worktrees, with shared memory and clean handoff when a seat runs low. Windows, Linux, and macOS (Apple silicon). v1.1.7. 7-day trial, no card; Founders Edition is $29 one-time for early buyers ($49 regular).
+- [VedPatrika](https://vedpatrika.in/): Hindi and English Vedic astrology site powered by NASA JPL ephemeris calculations — free kundli calculators and paid reports (Janma Patrika ₹299, Kundli Milan, Varshphal) delivered digitally on WhatsApp and email.
+
+## In the lab (unreleased)
+- Dextat: native Rust hardware telemetry, storage hygiene, zero-extract ZIP inspection, and developer cache cleanup for Windows and macOS (private beta).
+- Deskter: Windows desktop observation and control MCP server for coding agents with pre-click staleness checks and password-manager protection.
+- Rawmatic: offline local tool that turns raw clips and a song into a beat-synced 9:16 edit without uploading footage.
 
 ## Legal
 - [Agent Notch privacy](https://yuvaanlabs.com/agent-notch/privacy/), [terms](https://yuvaanlabs.com/agent-notch/terms/), [refund](https://yuvaanlabs.com/agent-notch/refund/)
