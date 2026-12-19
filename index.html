@@ -674,11 +674,11 @@ footer nav a:hover { color: var(--ivory); }
             <span class="pill-tag">Free OSS / Pro $4.99</span>
           </div>
           <h3>Agent Notch</h3>
-          <p>A live instrument strip on your taskbar, screen edge, or Mac camera notch. Watch quota across Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode — and approve or deny agent tool calls without losing focus.</p>
+          <p>A live instrument strip on your Windows screen edge, taskbar, or Mac camera notch. Watch quota across Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode — and approve or deny agent tool calls without losing focus.</p>
           <div class="spec-list">
-            <span>Taskbar · Side · Top</span>
+            <span>Windows taskbar &amp; edge</span>
+            <span>macOS camera notch</span>
             <span>Allow / Deny prompts</span>
-            <span>Click-to-terminal</span>
             <span>One-time Pro license</span>
           </div>
           <div class="card-cta">
@@ -688,19 +688,18 @@ footer nav a:hover { color: var(--ivory); }
         </div>
 
         <div class="notch-panel">
-          <div class="notch-viewport">
-            <video id="notchVideo" autoplay muted loop playsinline poster="/assets/notch-poster.jpg?v=20261219" aria-label="Agent Notch Pro native demo showing Taskbar, Side, and Top notch modes">
-              <source src="/assets/notch-modes.mp4?v=20261219" type="video/mp4">
+          <div class="notch-viewport" style="background:#0a0b0d;">
+            <video id="notchVideo" autoplay muted loop playsinline poster="/agent-notch/media/04-taskbar-poster.webp" aria-label="Agent Notch Pro running live in Windows taskbar mode">
+              <source src="/agent-notch/media/04-taskbar.mp4" type="video/mp4">
             </video>
           </div>
           <div class="notch-controls">
-            <div class="mode-pills" role="group" aria-label="Jump to Agent Notch display mode">
-              <button class="mode-btn" type="button" data-seek="0" aria-pressed="true">Taskbar</button>
-              <button class="mode-btn" type="button" data-seek="5" aria-pressed="false">Side</button>
-              <button class="mode-btn" type="button" data-seek="10" aria-pressed="false">Top</button>
+            <div class="mode-pills" role="group" aria-label="Switch Agent Notch platform demo">
+              <button class="mode-btn" type="button" data-clip="/agent-notch/media/04-taskbar.mp4" data-poster="/agent-notch/media/04-taskbar-poster.webp" data-fit="cover" aria-pressed="true">Windows</button>
+              <button class="mode-btn" type="button" data-clip="/agent-notch/media/mac-demo.mp4" data-poster="/agent-notch/media/mac-demo-poster.webp" data-fit="contain" aria-pressed="false">macOS</button>
               <button class="mode-btn" type="button" id="videoToggle" aria-label="Pause video">Ⅱ</button>
             </div>
-            <span class="visual-cap">Native UI · Sample data</span>
+            <span class="visual-cap">v1.9.11 · Live capture</span>
           </div>
         </div>
       </article>
@@ -884,38 +883,38 @@ footer nav a:hover { color: var(--ivory); }
     });
   }
 
-  // Agent Notch video mode switcher (0s Taskbar, 5s Side, 10s Top)
+  // Agent Notch platform clip switcher (Windows 1.9.11 taskbar vs macOS notch)
   var video = document.getElementById('notchVideo');
-  var modeBtns = document.querySelectorAll('.mode-btn[data-seek]');
+  var clipBtns = document.querySelectorAll('.mode-btn[data-clip]');
   var toggleBtn = document.getElementById('videoToggle');
   var userPaused = reduce;
   if (reduce && video) video.pause();
 
-  function syncVideoUI() {
-    if (!video) return;
-    var idx = Math.floor((video.currentTime || 0) / 5) % 3;
-    modeBtns.forEach(function (b, i) { b.setAttribute('aria-pressed', i === idx ? 'true' : 'false'); });
-    if (toggleBtn) {
-      toggleBtn.textContent = video.paused ? '▶' : 'Ⅱ';
-      toggleBtn.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
-    }
+  function syncToggleUI() {
+    if (!video || !toggleBtn) return;
+    toggleBtn.textContent = video.paused ? '▶' : 'Ⅱ';
+    toggleBtn.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
   }
   if (video) {
-    ['timeupdate', 'play', 'pause'].forEach(function (ev) { video.addEventListener(ev, syncVideoUI); });
-    modeBtns.forEach(function (b) {
+    ['play', 'pause'].forEach(function (ev) { video.addEventListener(ev, syncToggleUI); });
+    clipBtns.forEach(function (b) {
       b.addEventListener('click', function () {
-        video.currentTime = parseFloat(b.dataset.seek) + 0.05;
-        if (!userPaused) video.play().catch(syncVideoUI);
-        syncVideoUI();
+        clipBtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        video.style.objectFit = b.dataset.fit || 'cover';
+        video.poster = b.dataset.poster || '';
+        video.src = b.dataset.clip;
+        video.load();
+        if (!userPaused) video.play().catch(syncToggleUI);
+        syncToggleUI();
       });
     });
     if (toggleBtn) {
       toggleBtn.addEventListener('click', function () {
         userPaused = !video.paused;
-        if (userPaused) video.pause(); else video.play().catch(syncVideoUI);
+        if (userPaused) video.pause(); else video.play().catch(syncToggleUI);
       });
     }
-    syncVideoUI();
+    syncToggleUI();
   }
 
   // Hivelane interactive CLI replay (runs once when scrolled into view, or on Replay click)

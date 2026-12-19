@@ -5,7 +5,7 @@
 Contact: adityarya@yuvaanlabs.com (product support: support@yuvaanlabs.com). Products are priced as one-time licenses or one-time reports where possible, not subscriptions.
 
 ## Shipped products
-- [Agent Notch](https://yuvaanlabs.com/agent-notch/): live usage quota and Allow/Deny tool prompts for Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode on your Windows taskbar/screen edge or around the Mac camera notch. Free version: Windows 10 and 11, open source (MIT). Pro runs on Windows and macOS (Apple silicon), priced at $4.99 one-time for early buyers ($8.99 regular), and adds click-to-terminal, taskbar mode, and Allow/Deny prompts.
+- [Agent Notch](https://yuvaanlabs.com/agent-notch/): live usage quota and Allow/Deny tool prompts for Claude Code, Codex, Gemini, Cursor, Grok, and OpenCode on your Windows screen edge, taskbar, or around the Mac camera notch. Free version: Windows 10 and 11, open source (MIT). Pro (v1.9.11) runs on Windows and macOS (Apple silicon), priced at $4.99 one-time for early buyers ($8.99 regular), and adds click-to-terminal, taskbar mode, and Allow/Deny prompts.
 - [Agent Notch install guide for agents](https://yuvaanlabs.com/agent-notch/install.md): steps a coding agent can follow to install Agent Notch.
 - [Agent Notch changelog](https://yuvaanlabs.com/agent-notch/changelog/)
 - [AI coding agent usage limits](https://yuvaanlabs.com/agent-notch/limits/): how Claude Code, Codex, and Antigravity limits work and how to check each ([Claude Code](https://yuvaanlabs.com/agent-notch/limits/claude-code/), [Codex](https://yuvaanlabs.com/agent-notch/limits/codex/), [Antigravity](https://yuvaanlabs.com/agent-notch/limits/antigravity/)).

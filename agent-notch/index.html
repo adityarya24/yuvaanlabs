@@ -212,6 +212,10 @@
     .narrow > * { max-width: 720px; }
 
     nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; font-size: 14px; }
+    nav .brand-group { display: flex; align-items: center; gap: 10px; }
+    nav .parent { color: var(--muted); font-weight: 500; }
+    nav .parent:hover { color: var(--ink); text-decoration: none; }
+    nav .sep { color: var(--faint); user-select: none; }
     nav .mark { display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink); }
     nav .mark svg { flex: none; }
     nav .links { display: flex; gap: 20px; }
@@ -321,14 +325,14 @@
       .plans { grid-template-columns: 1fr; }
     }
     @media (max-width: 480px) {
-      nav .links a.hide-sm { display: none; }
+      nav .hide-sm { display: none; }
       .install { flex-direction: column; align-items: stretch; }
       .install code { white-space: pre-wrap; word-break: break-all; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Agent Notch","url":"https://yuvaanlabs.com/agent-notch/","publisher":{"@type":"Organization","name":"Yuvaan Labs","url":"https://yuvaanlabs.com/"},"description":"A slim notch on the edge of your Windows screen showing live quota for Claude Code, Codex, Gemini, Cursor, Grok and OpenCode.","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS","image":"https://yuvaanlabs.com/agent-notch/poster.jpg","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"4.99","priceCurrency":"USD"}],"author":{"@type":"Person","name":"Aditya Arya","url":"https://adityarya.dev/"}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Agent Notch","url":"https://yuvaanlabs.com/agent-notch/","publisher":{"@type":"Organization","name":"Yuvaan Labs","url":"https://yuvaanlabs.com/"},"description":"A slim notch on the edge of your Windows screen or around your Mac's camera notch showing live quota for Claude Code, Codex, Gemini, Cursor, Grok and OpenCode.","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS","image":"https://yuvaanlabs.com/agent-notch/media/04-taskbar-poster.webp","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"4.99","priceCurrency":"USD"}],"author":{"@type":"Person","name":"Aditya Arya","url":"https://adityarya.dev/"}}
   </script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Agent Notch show?", "acceptedAnswer": {"@type": "Answer", "text": "A slim pill on the right edge of your screen with one ring per coding agent (with Pro on a Mac, the rings sit around the camera notch). Each ring shows that agent's session and weekly limits, read the same way its own CLI reads them; hover a ring for reset times. A ring turns amber, then red, and you get a notification when an agent crosses your alert threshold. A ring also glows while its agent is busy, so you can see which session is still running."}}, {"@type": "Question", "name": "Which AI coding tools does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Live quota for Claude Code, OpenAI Codex, Gemini / Antigravity, Cursor, Grok CLI and OpenCode Go. Aider, Copilot, Amp, Goose, Cline, Windsurf and other CLIs get an icon and the activity glow only, never a made-up number. Using an agent that isn't covered yet? Request it on GitHub."}}, {"@type": "Question", "name": "What's the difference between Free and Pro?", "acceptedAnswer": {"@type": "Answer", "text": "Free is open source (MIT): live quota rings for 6 agents, alerts at your threshold, the activity glow for any CLI, and custom CLIs and ring order. Pro adds the jump back to work: click a ring to bring that agent's terminal to the front, a \"Waiting on you\" alert when an agent needs input, a \"Done\" alert when it finishes, allow or deny Claude Code prompts from the notch, one-click alert setup for Claude Code, Codex, Gemini, Grok and OpenCode, and one key for two computers with all future updates."}}, {"@type": "Question", "name": "Does it send my data anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No Agent Notch account, and the free app sends nothing to me. It reads the sign-in your agent CLIs already keep on your machine and asks each provider for your usage the same way the CLI does. Pro sends your license key to Dodo Payments to check it, and to my update server when it checks for updates. The activity glow uses process and file timestamps only; it never reads your prompts or transcripts."}}, {"@type": "Question", "name": "Does it work on Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Pro does. Agent Notch Pro runs on Macs with Apple silicon (M1 or newer): the rings sit around the camera notch and open when your pointer reaches it, when an agent needs you, or when one finishes. On Mac, updates are a manual download from the download page for now. The free version is Windows only (10 and 11)."}}, {"@type": "Question", "name": "Will the free version stay free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The notch is MIT-licensed open source. Pro adds new features on top; nothing in Free gets taken away."}}, {"@type": "Question", "name": "Is Pro a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. You pay once and keep Pro, with updates. The first 100 buyers pay $4.99; after that it's $8.99. One license works on two of your computers."}}, {"@type": "Question", "name": "Where do I get Pro after buying?", "acceptedAnswer": {"@type": "Answer", "text": "Dodo Payments emails you a license key right after you pay; check spam or promotions if it hasn't arrived in a few minutes. Download the installer from the download page with your key and run it (Windows 10/11 with no admin rights, or a Mac with Apple silicon). Then open the tray or menu bar icon, choose \"Enter license key...\" and paste your key. Steps are in After you buy Pro. Stuck? Write to support@yuvaanlabs.com."}}, {"@type": "Question", "name": "What happens to Pro if I'm offline?", "acceptedAnswer": {"@type": "Answer", "text": "Pro keeps working for 7 days without a connection. The license is checked once a day."}}, {"@type": "Question", "name": "Can I get only Agent Notch alerts, and silence everything else?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The cyan halo and the done glow come from the notch itself, so they show even with Windows notifications off; only the toast and its sound need notifications. To keep just those: Settings, System, Notifications, turn on Do not disturb, then add Agent Notch under \"Set priority notifications\". Everything else stays quiet."}}, {"@type": "Question", "name": "How do I see how much Claude Code quota is left?", "acceptedAnswer": {"@type": "Answer", "text": "Hover the Claude Code ring. The card shows the session and weekly numbers your CLI is working from, and when each window resets; the Codex, Gemini / Antigravity, Cursor, Grok CLI and OpenCode Go rings work the same way. There is nothing to log into: it reads the sign-in Claude Code already keeps on your machine."}}, {"@type": "Question", "name": "Do I still need to type /usage to see my Claude Code limits?", "acceptedAnswer": {"@type": "Answer", "text": "Not to see them, no; /usage still works. Inside a Claude Code session, /usage shows your plan's limits. Agent Notch reads the same session and weekly numbers from the sign-in Claude Code already keeps on your machine, and keeps both windows on screen, with the reset time on hover."}}, {"@type": "Question", "name": "Does it show my plan's real limits, or hardcoded numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Your plan's real ones, read the same way each CLI reads them: the session window (five hours on Claude Code) and the weekly window, each with a reset time on hover. Nothing is guessed; where Agent Notch can't read an agent's usage, it shows nothing instead of a made-up number. The usage-limit guides for Claude Code, Codex and Antigravity explain how each plan's windows work."}}]}
@@ -338,10 +342,14 @@
 <body>
   <div class="wrap">
     <nav>
-      <a class="mark" href="#">
-        <svg width="14" height="26" viewBox="0 0 14 26" aria-hidden="true"><rect width="14" height="26" rx="7" fill="#11110f"/><circle cx="7" cy="8" r="3" fill="none" stroke="#f5a524" stroke-width="1.6"/><circle cx="7" cy="17.5" r="3" fill="none" stroke="#34d399" stroke-width="1.6"/></svg>
-        Agent Notch
-      </a>
+      <div class="brand-group">
+        <a class="parent hide-sm" href="/">Yuvaan Labs</a>
+        <span class="sep hide-sm" aria-hidden="true">/</span>
+        <a class="mark" href="#">
+          <svg width="14" height="26" viewBox="0 0 14 26" aria-hidden="true"><rect width="14" height="26" rx="7" fill="#11110f"/><circle cx="7" cy="8" r="3" fill="none" stroke="#f5a524" stroke-width="1.6"/><circle cx="7" cy="17.5" r="3" fill="none" stroke="#34d399" stroke-width="1.6"/></svg>
+          Agent Notch
+        </a>
+      </div>
       <div class="links">
         <a href="#install">Install</a>
         <a href="#pricing">Pro</a>
@@ -361,7 +369,7 @@
         <p class="meta">Free on Windows (open source) · Pro on Windows and Mac · no account · <a href="changelog/">What's new</a></p>
       </div>
       <div class="video">
-        <video src="launch.mp4" poster="poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Agent Notch launch video: quota rings for each coding agent on the edge of the screen"></video>
+        <video src="media/04-taskbar.mp4" poster="media/04-taskbar-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Agent Notch running live in the Windows taskbar: hovering each ring shows session and weekly quota, and Claude prompts appear above the bar"></video>
       </div>
     </header>
   </div>
@@ -392,8 +400,8 @@
 
   <section>
     <div class="wrap">
-      <h2>Now on your <em>Mac</em></h2>
-      <p class="sub">New in Pro 1.9.8. On a Mac with Apple silicon (M1 or newer), the rings sit around the camera notch.</p>
+      <h2>On your <em>Mac</em></h2>
+      <p class="sub">On a Mac with Apple silicon (M1 or newer), the rings sit around the camera notch.</p>
       <div class="tb">
         <div class="card"><div class="clip mac"><video src="media/mac-demo.mp4" poster="media/mac-demo-poster.webp" width="880" height="1000" autoplay muted loop playsinline preload="metadata" aria-label="On a MacBook notch, the Claude ring spins while it works, then hovering each ring shows its quota card: Codex, Claude Code, Antigravity, Cursor, OpenCode and Grok"></video></div></div>
         <ul>
@@ -408,10 +416,13 @@
 
   <section>
     <div class="wrap">
-      <h2>Now in your <em>taskbar</em></h2>
-      <p class="sub">New in Pro 1.8. Switch Display to Taskbar in Settings and your rings sit in the empty part of the Windows 11 taskbar, always visible.</p>
+      <h2>In your <em>taskbar</em></h2>
+      <p class="sub">Switch Display to Taskbar in Settings and your rings sit in the empty part of the Windows 11 taskbar, always visible.</p>
       <div class="tb">
-        <div class="card"><div class="clip"><video src="media/04-taskbar.mp4" poster="media/04-taskbar-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Hovering taskbar rings shows each agent's quota card; a Claude question card appears above the taskbar and is answered with one tap"></video></div></div>
+        <div class="card" style="background:#0d1322;border-color:#1e2638;padding:28px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;">
+          <img src="media/taskbar-rings-percent.webp" alt="Agent Notch quota rings with percentage labels sitting cleanly inside the Windows 11 taskbar" loading="lazy" style="width:100%;max-width:440px;border-radius:10px;">
+          <span style="font:12px 'JetBrains Mono',monospace;color:#8e99ad;">Live percentage rings · blends right into Windows 11</span>
+        </div>
         <ul>
           <li><strong>Hover a ring</strong> for the exact session and weekly numbers, on a card just above the taskbar.</li>
           <li><strong>Answer Claude from the taskbar.</strong> When Claude Code asks, tap an option and it keeps going.</li>
