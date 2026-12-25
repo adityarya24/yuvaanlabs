@@ -9,7 +9,7 @@ Contact: adityarya@yuvaanlabs.com (product support: support@yuvaanlabs.com). Pro
 - [Agent Notch install guide for agents](https://yuvaanlabs.com/agent-notch/install.md): steps a coding agent can follow to install Agent Notch.
 - [Agent Notch changelog](https://yuvaanlabs.com/agent-notch/changelog/)
 - [AI coding agent usage limits](https://yuvaanlabs.com/agent-notch/limits/): how Claude Code, Codex, and Antigravity limits work and how to check each ([Claude Code](https://yuvaanlabs.com/agent-notch/limits/claude-code/), [Codex](https://yuvaanlabs.com/agent-notch/limits/codex/), [Antigravity](https://yuvaanlabs.com/agent-notch/limits/antigravity/)).
-- [Hivelane](https://yuvaanlabs.com/hivelane/): local-first coordinator for coding agents across isolated git worktrees, with shared memory and clean handoff when a seat runs low. Windows, Linux, and macOS (Apple silicon). v1.1.7. 7-day trial, no card; Founders Edition is $29 one-time for early buyers ($49 regular).
+- [Hivelane](https://yuvaanlabs.com/hivelane/): local-first coordinator for coding agents across isolated git worktrees, with shared memory and clean handoff when a seat runs low. Windows, Linux, and macOS (Apple silicon). v1.1.8. 7-day trial, no card; Founders Edition is $29 one-time for early buyers ($49 regular).
 - [VedPatrika](https://vedpatrika.in/): Hindi and English Vedic astrology site powered by NASA JPL ephemeris calculations — free kundli calculators and paid reports (Janma Patrika ₹299, Kundli Milan, Varshphal) delivered digitally on WhatsApp and email.
 
 ## In the lab (unreleased)
