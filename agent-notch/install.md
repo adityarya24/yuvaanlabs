@@ -50,10 +50,10 @@ Errors from the request: **403** = the key is not valid (ask them to check their
 **Check the file before running it.** The SHA-256 printed above must equal (case does not matter):
 
 ```
-a114a6bc72021a85a4634dbf34a6ce01348947262cb1b4895f6989a4a92751e2
+98f77c4539045ff3750831b9677edab9e72aadd85c23e594ac630dfd0d08e63e
 ```
 
-This is version <!-- PRO-VERSION -->1.9.11<!-- /PRO-VERSION -->. If the hash differs, **do not run the file**.
+This is version <!-- PRO-VERSION -->1.9.12<!-- /PRO-VERSION -->. If the hash differs, **do not run the file**.
 Delete it and tell the person to write to support@yuvaanlabs.com.
 
 If it matches, install silently (per user, no admin) and start the app:

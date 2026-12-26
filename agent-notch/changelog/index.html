@@ -159,9 +159,30 @@
     </nav>
     <main>
       <h1>Changelog</h1>
-      <p class="updated">Latest: Pro 1.9.11, 24 November 2026 · Free 1.4.3</p>
+      <p class="updated">Latest: Pro 1.9.12, 26 December 2026 · Free 1.4.3</p>
       <p>What changed in each release, newest first. Back to <a href="../">Agent Notch</a>.</p>
       <!-- CHANGELOG-START -->
+      <h2>1.9.12</h2>
+      <p class="updated">26 December 2026 · Pro</p>
+      <h3>Fixed</h3>
+      <ul>
+        <li>OpenCode: the quota card works with OpenCode 2. The new version keeps its sign-in in a database instead of <code>auth.json</code>; both are read now.</li>
+        <li>Antigravity: the quota ring works with the sign-in newer agy versions make. When Google does not answer Agent Notch directly, it asks agy itself (<code>agy usage</code>, which spends no tokens).</li>
+        <li>Grok: the card shows your account and the model in use, like the other cards. OpenCode shows the account too.</li>
+        <li>Antigravity: the card is tall enough for both limit groups, so you no longer have to scroll it.</li>
+        <li>Codex, Claude Code and Antigravity: the model in use shows on a fresh install too, before you have picked one in settings.</li>
+        <li>Antigravity (agy): the ring now shows when it works, asks you something, or finishes. The hook used to go into Gemini CLI's settings file, which agy never reads. Open Settings &gt; Pro &gt; Agent hooks, press Update for Antigravity, then restart agy.</li>
+        <li>A question or approval you answered in the notch can no longer show up again for a moment.</li>
+        <li>Codex no longer shows "waiting for you" when its own reviewer handles the approval (<code>approvals_reviewer = "auto_review"</code>) and there is nothing for you to answer.</li>
+      </ul>
+      <h3>Changed</h3>
+      <ul>
+        <li>The agent is called Antigravity everywhere, no longer Gemini. Model names stay as they are.</li>
+      </ul>
+      <h3>Note</h3>
+      <ul>
+        <li>This update is for Windows. The Mac download stays at 1.9.11 for now.</li>
+      </ul>
       <h2>1.9.11</h2>
       <p class="updated">24 November 2026 · Pro</p>
       <h3>Fixed</h3>
