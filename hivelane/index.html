@@ -282,6 +282,13 @@
     .strip.green .list li::before { color: var(--green); }
     .list code, .box code, .steps code, .after code, .faq code, code.inline { font-size: 12.5px; background: #05080d; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; color: var(--ink); }
 
+    /* Review loop: text on the left, an example run on the right. */
+    .loop { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
+    .loop > * { min-width: 0; }
+    .loop .sub { margin-bottom: 20px; }
+    .loop .term-bar span { font: 500 12px var(--mono); color: var(--faint); margin-left: 8px; }
+    .loop .term pre { min-height: 0; }
+
     .steps { list-style: none; counter-reset: step; display: grid; gap: 12px; }
     .steps li { counter-increment: step; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px 18px 64px; position: relative; color: var(--muted); font-size: 15px; }
     .steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 20px; top: 18px; font: 600 13px var(--mono); color: var(--cyan); }
@@ -347,7 +354,7 @@
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 24px; }
       .lede { max-width: none; }
-      .strips, .plans, .box { grid-template-columns: 1fr; }
+      .strips, .plans, .box, .loop { grid-template-columns: 1fr; }
       .radar { right: -320px; top: 120px; }
     }
     @media (max-width: 480px) {
@@ -479,6 +486,39 @@ Started background job 20261014101702-b7c2e1 (agent: codex).
             </ul>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review-loop">
+    <div class="wrap loop">
+      <div>
+        <div class="kicker">Review loop · new in 1.1.9</div>
+        <h2>You pay three AIs. <span>Why are you the messenger?</span></h2>
+        <p class="sub">Ask once. One agent writes the code, your tests run, and agents from other providers review the diff. What they find goes straight back to the writer. You get the finished branch, not the copy-paste.</p>
+        <ul class="list">
+          <li>An approval never overrides a failing test</li>
+          <li>Up to three rounds by default. If they still disagree, you decide</li>
+          <li>Each round is a commit on its own branch, and nothing is merged</li>
+          <li>Ask for it in plain words from Claude Code or Codex</li>
+        </ul>
+      </div>
+      <div>
+        <div class="term" role="region" aria-label="Example of a Hivelane review loop: Codex writes, Claude and Antigravity review">
+          <div class="term-bar"><i></i><i></i><i></i><span>review loop</span></div>
+<pre><span class="p">$</span> hivelane-dispatch loop "fix the date parser" --check "npm test" --writer codex --reviewer claude --reviewer agy
+<span class="g">VERDICT: PASS</span>
+
+loop: codex writes, claude, agy review
+  round 1: codex wrote, checks 1/1, <span class="w">claude: changes</span>, agy: approve
+  round 2: codex wrote, checks 1/1, <span class="g">claude: approve</span>, <span class="g">agy: approve</span>
+
+checks:
+  <span class="g">[PASS]</span> npm test 4.2s
+
+<span class="d">Nothing was merged.</span></pre>
+        </div>
+        <p class="term-note">Example run, shortened. The format is Hivelane's own.</p>
       </div>
     </div>
   </section>
