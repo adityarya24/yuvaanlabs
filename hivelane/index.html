@@ -514,7 +514,7 @@ Started background job 20261014101702-b7c2e1 (agent: codex).
           <li>Answers come in blind, so nobody just agrees with the first idea</li>
           <li>They can wait for you after the answers, so your say reaches all of them</li>
           <li>Hivelane counts who chose which plan. If they split, you decide</li>
-          <li>Give your agents names of your own. These are ours</li>
+          <li>You can give your agents names of your own</li>
           <li>No code is changed. The review loop below can build the plan</li>
         </ul>
         <p class="cmd"><code class="inline">hivelane-dispatch discuss "question" --chat</code></p>
@@ -525,14 +525,14 @@ Started background job 20261014101702-b7c2e1 (agent: codex).
           <div class="chat">
             <p class="me">People miss it when a long job finishes. How should Hivelane tell them?</p>
             <p class="round">Everyone answers alone</p>
-            <div class="m r"><i aria-hidden="true">R</i><div><b>Rudra</b>Claude Code · Plan A</div><p>Show a native desktop notification when a background job finishes or fails.</p></div>
-            <div class="m a"><i aria-hidden="true">A</i><div><b>Abhimanyu</b>OpenAI Codex · Plan B</div><p>Ship opt-in native desktop notifications for completed and failed jobs.</p></div>
-            <div class="m s"><i aria-hidden="true">S</i><div><b>Satyaki</b>Antigravity · Plan C</div><p>Native OS notifications reach humans in other windows without a daemon or new dependency.</p></div>
+            <div class="m r"><i aria-hidden="true">C</i><div><b>Claude Code</b>Plan A</div><p>Show a native desktop notification when a background job finishes or fails.</p></div>
+            <div class="m a"><i aria-hidden="true">X</i><div><b>Codex</b>Plan B</div><p>Ship opt-in native desktop notifications for completed and failed jobs.</p></div>
+            <div class="m s"><i aria-hidden="true">A</i><div><b>Antigravity</b>Plan C</div><p>Native OS notifications reach humans in other windows without a daemon or new dependency.</p></div>
             <p class="me">On by default, please. Nobody turns on a setting they have never heard of. And one notification per discussion, not seven.</p>
             <p class="round">They read each other's plans</p>
-            <div class="m a"><i aria-hidden="true">A</i><div><b>Abhimanyu</b>on Plan B, their own</div><p>Withdraw it. Opt-in contradicts the human requirement.<small>Goes with <b>Plan A</b> by Rudra</small></p></div>
-            <div class="m s"><i aria-hidden="true">S</i><div><b>Satyaki</b>on Plan C, their own</div><p>Over-engineered and buggy.<small>Goes with <b>Plan A</b> by Rudra</small></p></div>
-            <p class="sum">All agents chose the same plan. Rudra writes the final one.</p>
+            <div class="m a"><i aria-hidden="true">X</i><div><b>Codex</b>on Plan B, their own</div><p>Withdraw it. Opt-in contradicts the human requirement.<small>Goes with <b>Plan A</b> by Claude Code</small></p></div>
+            <div class="m s"><i aria-hidden="true">A</i><div><b>Antigravity</b>on Plan C, their own</div><p>Over-engineered and buggy.<small>Goes with <b>Plan A</b> by Claude Code</small></p></div>
+            <p class="sum">All agents chose the same plan. Claude Code writes the final one.</p>
           </div>
         </div>
         <p class="term-note">A real run on Hivelane's own code, shortened.</p>
