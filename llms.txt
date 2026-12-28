@@ -19,6 +19,7 @@ Contact: adityarya@yuvaanlabs.com (product support: support@yuvaanlabs.com). Pro
 
 ## Legal
 - [Agent Notch privacy](https://yuvaanlabs.com/agent-notch/privacy/), [terms](https://yuvaanlabs.com/agent-notch/terms/), [refund](https://yuvaanlabs.com/agent-notch/refund/)
+- [Codex hit its limit? Continue the task in Claude Code](https://yuvaanlabs.com/hivelane/codex-to-claude-code/): how to move unfinished work by hand, from Codex Cloud, or with Hivelane
 - [Hivelane privacy](https://yuvaanlabs.com/hivelane/privacy/), [terms](https://yuvaanlabs.com/hivelane/terms/), [refund](https://yuvaanlabs.com/hivelane/refund/)
 
 ## Machine-readable

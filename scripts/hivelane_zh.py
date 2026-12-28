@@ -186,7 +186,7 @@ T = [
  ("No. If you turn on pull requests for finished tasks, Hivelane opens the PR and stops there. It won't publish when checks fail or when the diff looks like it contains a secret.", '不会。如果你为完成的任务开启 PR，Hivelane 开好 PR 就停下。检查没过，或 diff 里疑似有密钥时，不会发布。'),
  # footer
  ('Built by <a href="https://adityarya.dev/">Aditya Arya</a>, who runs these agents every day. Made by <a href="https://yuvaanlabs.com/">Yuvaan Labs</a>.', '由每天都在用这些 Agent 的 <a href="https://adityarya.dev/">Aditya Arya</a> 开发，<a href="https://yuvaanlabs.com/">Yuvaan Labs</a> 出品。'),
- ('>Privacy</a>', '>隐私</a>'), ('>Terms</a>', '>条款</a>'), ('>Refunds</a>', '>退款</a>'),
+ ('>Codex to Claude Code guide</a>', '>Codex 转 Claude Code 指南（英文）</a>'), ('>Privacy</a>', '>隐私</a>'), ('>Terms</a>', '>条款</a>'), ('>Refunds</a>', '>退款</a>'),
  # scripts
  ('the Claude seat runs low halfway through a task', '任务做到一半，Claude 的额度快用完了'), ('any agent, any session, same memory', '任何 Agent、任何会话，同一份记忆'),
  ('That email address doesn\\u2019t look right.', '邮箱地址好像不对。'),
@@ -228,7 +228,7 @@ page = page.replace('定好的方案可以交给下面的互审循环去实现',
 page = page.replace('<link rel="canonical" href="https://yuvaanlabs.com/hivelane/" />', '<link rel="canonical" href="https://yuvaanlabs.com/hivelane/zh/" />')
 page = page.replace('<meta property="og:url" content="https://yuvaanlabs.com/hivelane/" />', '<meta property="og:url" content="https://yuvaanlabs.com/hivelane/zh/" />\n  <meta property="og:locale" content="zh_CN" />')
 page = page.replace('https://yuvaanlabs.com/hivelane/og.png', 'https://yuvaanlabs.com/hivelane/og-zh.png')
-page = re.sub(r'href="(download/|privacy/|terms/|refund/|favicon\.ico|favicon\.svg|apple-touch-icon\.png)"', r'href="../\1"', page)
+page = re.sub(r'href="(download/|codex-to-claude-code/|privacy/|terms/|refund/|favicon\.ico|favicon\.svg|apple-touch-icon\.png)"', r'href="../\1"', page)
 page = page.replace('<a href="./zh/" lang="zh-CN" hreflang="zh-CN">中文</a>', '<a href="../" lang="en" hreflang="en">English</a>')
 page = page.replace('</head>', '''<style>
     /* Chinese type: system fonts, no tight or wide tracking, a little more air. */
