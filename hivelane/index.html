@@ -289,6 +289,20 @@
     .loop .term-bar span { font: 500 12px var(--mono); color: var(--faint); margin-left: 8px; }
     .loop .term pre { min-height: 0; }
 
+    /* Discussion: the chat page of a real run, shortened. */
+    .loop.talk { align-items: start; }
+    .talk .cmd { margin-top: 22px; }
+    .chat { display: grid; gap: 14px; padding: 18px; font-size: 14.5px; line-height: 1.55; }
+    .chat .round { font-size: 12.5px; color: var(--faint); text-align: center; }
+    .chat .m { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 2px 10px; }
+    .chat .m > i { grid-row: 1 / span 2; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font: 600 13px var(--head); color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
+    .chat .m > div { font-size: 13px; color: var(--faint); } .chat .m > div b { color: var(--c); font-weight: 600; margin-right: 6px; font-size: 14px; }
+    .chat .m p { width: fit-content; background: var(--panel); border: 1px solid var(--line); border-radius: 4px 12px 12px 12px; padding: 9px 13px; color: #c9d4e3; }
+    .chat .m p small { display: block; margin-top: 6px; font-size: 12.5px; color: var(--faint); } .chat .m p small b { color: var(--ink); font-weight: 600; }
+    .chat .r { --c: var(--cyan); } .chat .a { --c: var(--green); } .chat .s { --c: var(--amber); }
+    .chat .me { justify-self: end; max-width: 88%; background: #16304a; color: var(--ink); border-radius: 12px 4px 12px 12px; padding: 9px 13px; }
+    .chat .sum { border-top: 1px solid var(--line); padding-top: 12px; font-size: 13.5px; color: var(--muted); }
+
     .steps { list-style: none; counter-reset: step; display: grid; gap: 12px; }
     .steps li { counter-increment: step; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px 18px 64px; position: relative; color: var(--muted); font-size: 15px; }
     .steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 20px; top: 18px; font: 600 13px var(--mono); color: var(--cyan); }
@@ -490,10 +504,46 @@ Started background job 20261014101702-b7c2e1 (agent: codex).
     </div>
   </section>
 
+  <section id="discuss">
+    <div class="wrap loop talk">
+      <div>
+        <div class="kicker">Discuss · new in 1.2.0</div>
+        <h2>Let them argue <span>before anyone writes code.</span></h2>
+        <p class="sub">Ask a question. Two or three agents from different providers read your code and answer alone, then pick holes in each other's plans. One of them writes the final plan. You watch it as a group chat, and you can join in.</p>
+        <ul class="list">
+          <li>Answers come in blind, so nobody just agrees with the first idea</li>
+          <li>They can wait for you after the answers, so your say reaches all of them</li>
+          <li>Hivelane counts who chose which plan. If they split, you decide</li>
+          <li>Give your agents names of your own. These are ours</li>
+          <li>No code is changed. The review loop below can build the plan</li>
+        </ul>
+        <p class="cmd"><code class="inline">hivelane-dispatch discuss "question" --chat</code></p>
+      </div>
+      <div>
+        <div class="term" role="region" aria-label="A real Hivelane discussion, shortened: three agents answer, the human speaks, and two agents give up their own plan">
+          <div class="term-bar"><i></i><i></i><i></i><span>discussion</span></div>
+          <div class="chat">
+            <p class="me">People miss it when a long job finishes. How should Hivelane tell them?</p>
+            <p class="round">Everyone answers alone</p>
+            <div class="m r"><i aria-hidden="true">R</i><div><b>Rudra</b>Claude Code · Plan A</div><p>Show a native desktop notification when a background job finishes or fails.</p></div>
+            <div class="m a"><i aria-hidden="true">A</i><div><b>Abhimanyu</b>OpenAI Codex · Plan B</div><p>Ship opt-in native desktop notifications for completed and failed jobs.</p></div>
+            <div class="m s"><i aria-hidden="true">S</i><div><b>Satyaki</b>Antigravity · Plan C</div><p>Native OS notifications reach humans in other windows without a daemon or new dependency.</p></div>
+            <p class="me">On by default, please. Nobody turns on a setting they have never heard of. And one notification per discussion, not seven.</p>
+            <p class="round">They read each other's plans</p>
+            <div class="m a"><i aria-hidden="true">A</i><div><b>Abhimanyu</b>on Plan B, their own</div><p>Withdraw it. Opt-in contradicts the human requirement.<small>Goes with <b>Plan A</b> by Rudra</small></p></div>
+            <div class="m s"><i aria-hidden="true">S</i><div><b>Satyaki</b>on Plan C, their own</div><p>Over-engineered and buggy.<small>Goes with <b>Plan A</b> by Rudra</small></p></div>
+            <p class="sum">All agents chose the same plan. Rudra writes the final one.</p>
+          </div>
+        </div>
+        <p class="term-note">A real run on Hivelane's own code, shortened.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="review-loop">
     <div class="wrap loop">
       <div>
-        <div class="kicker">Review loop · new in 1.1.9</div>
+        <div class="kicker">Review loop</div>
         <h2>You pay three AIs. <span>Why are you the messenger?</span></h2>
         <p class="sub">Ask once. One agent writes the code, your tests run, and agents from other providers review the diff. What they find goes straight back to the writer. You get the finished branch, not the copy-paste.</p>
         <ul class="list">
