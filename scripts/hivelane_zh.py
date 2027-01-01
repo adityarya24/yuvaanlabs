@@ -114,7 +114,7 @@ T = [
  ("When a provider says the quota is gone, Hivelane notes the cooldown and stops sending that account work until it's back.", '厂商提示额度用完时，Hivelane 会记下冷却时间，恢复之前不再给这个账号派活。'),
  ('</code> shows them.', '</code> 可以查看。'),
  ('Control room <i>', '控制台 <i>'),
- ('opens a page on your machine where you choose who leads, codes and reviews, start and stop jobs, give a project its rules, and see the tokens of each job.', '会在本机打开一个页面：选择由谁统筹、编码和审查，启动或停止任务，为项目设定规则，并查看每个任务的 token 用量。'),
+ ('opens a page on your machine where you choose who leads, codes and reviews, start and stop jobs, give a project its rules, and see the tokens of each job. Speak a task instead of typing it, and put a finished change into your project with one button.', '会在本机打开一个页面：选择由谁统筹、编码和审查，启动或停止任务，为项目设定规则，并查看每个任务的 token 用量。任务可以直接说出来，完成的改动点一下按钮就能放进你的项目。'),
  ('Agents that talk', 'Agent 之间互通消息'),
  ("An event bus lets agents publish and subscribe to each other's updates, instead of you copying messages between terminals.", '通过事件总线，Agent 可以发布和订阅彼此的更新，不用你在终端之间复制消息。'),
  ('Focus overlap check', '工作重叠检查'),
