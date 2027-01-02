@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#070a10" />
-  <title>Hivelane — orchestrate Claude Code, Codex and Cursor agents</title>
-  <meta name="description" content="Your main agent stays in charge: Claude Code, Codex and Cursor in one flow, handoff at usage limits, shared memory. Windows, Linux, macOS. 7-day trial, no card." />
+  <meta name="theme-color" content="#f5a524" />
+  <title>Hivelane: make Claude Code, Codex and OpenCode work as one team</title>
+  <meta name="description" content="Your coding agents plan together, review each other and take over at usage limits. One control room, one shared memory. Windows, Linux, macOS. 7-day trial, no card." />
   <link rel="canonical" href="https://yuvaanlabs.com/hivelane/" />
   <link rel="alternate" hreflang="en" href="https://yuvaanlabs.com/hivelane/" />
   <link rel="alternate" hreflang="zh-CN" href="https://yuvaanlabs.com/hivelane/zh/" />
   <link rel="alternate" hreflang="x-default" href="https://yuvaanlabs.com/hivelane/" />
-  <meta property="og:title" content="Hivelane — orchestrate Claude Code, Codex and Cursor agents" />
-  <meta property="og:description" content="Your main agent stays in charge. Hivelane routes work to Claude Code, Codex or Cursor, keeps agents out of each other's files and hands on when a seat runs low. 7-day trial, no card." />
+  <meta property="og:title" content="Hivelane: make Claude Code, Codex and OpenCode work as one team" />
+  <meta property="og:description" content="Your coding agents plan together, review each other and take over at usage limits. One control room, one shared memory. Windows, Linux, macOS. 7-day trial, no card." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://yuvaanlabs.com/hivelane/" />
   <meta property="og:image" content="https://yuvaanlabs.com/hivelane/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hivelane: air traffic control for your coding agents. 7-day trial, no card." />
+  <meta property="og:image:alt" content="Hivelane: make your coding agents work as one team. 7-day trial, no card." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://yuvaanlabs.com/hivelane/og.png" />
   <meta name="twitter:site" content="@adityarya_ai" />
@@ -26,8 +26,8 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <script defer src="https://cloud.umami.is/script.js" data-website-id="ab7623d2-d287-4aab-8f7e-bb1838ffde8e"></script>
+  <link rel="preload" href="/fonts/archivo-e3a28eade2.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/inter-6ab57b19c6.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/fonts/space-grotesk-4ecc7e89b7.woff2" as="font" type="font/woff2" crossorigin />
   <style>
 @font-face {
   font-family: 'Inter';
@@ -36,88 +36,77 @@
   font-display: swap;
   src: url(/fonts/inter-b6db4a06c1.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
+}@font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
+}@font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
   src: url(/fonts/inter-b6db4a06c1.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
+}@font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
   src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
+}@font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
   src: url(/fonts/inter-b6db4a06c1.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
+}@font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
   src: url(/fonts/inter-6ab57b19c6.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
+}@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   src: url(/fonts/jetbrains-mono-c8b23d7bdf.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
+}@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   src: url(/fonts/jetbrains-mono-0a7197f9e2.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
+}@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
   src: url(/fonts/jetbrains-mono-c8b23d7bdf.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
+}@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
   src: url(/fonts/jetbrains-mono-0a7197f9e2.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
+}@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
   src: url(/fonts/jetbrains-mono-c8b23d7bdf.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
+}@font-face {
   font-family: 'JetBrains Mono';
   font-style: normal;
   font-weight: 600;
@@ -125,744 +114,228 @@
   src: url(/fonts/jetbrains-mono-0a7197f9e2.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/fonts/space-grotesk-c0b2233dc1.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+@font-face { font-family: 'Archivo'; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; src: url(/fonts/archivo-e3a28eade2.woff2) format('woff2'); }
+:root { --amber: #f5a524; --ink: #16120a; --text: #1b1b1e; --muted: #55585f; --line: #e2e2e6; --panel: #f4f4f6; --dark: #0b0b0c;
+  --head: 'Archivo', 'Arial Black', sans-serif; --body: 'Inter', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, monospace; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; background: #fff; color: var(--text); font: 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+img, svg { display: block; } a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #1d5fc4; outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(1180px, 100% - 48px); margin-inline: auto; }
+h1, h2, h3, .price { font-family: var(--head); font-stretch: 108%; text-wrap: balance; }
+h1 { font-weight: 800; font-size: clamp(38px, 5.3vw, 76px); line-height: 1; letter-spacing: -.035em; margin: 0; }
+h2 { font-weight: 780; font-size: clamp(32px, 4.3vw, 58px); line-height: 1.03; letter-spacing: -.03em; margin: 0; }
+h3 { font-weight: 720; font-size: clamp(23px, 2.3vw, 31px); line-height: 1.14; letter-spacing: -.02em; margin: 0; }
+p { margin: 0; text-wrap: pretty; } code { font-family: var(--mono); font-size: .88em; }
+.sub { color: var(--muted); font-size: 19px; max-width: 58ch; margin-top: 18px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: 10px; font: 600 17px/1 var(--body); text-decoration: none; cursor: pointer; background: var(--ink); color: #fff; transition: transform .15s ease-out, background .15s; }
+.btn:hover { background: #33291a; } .btn:active { transform: translateY(1px); } .btn:disabled { opacity: .6; cursor: default; }
+.text-link { font-weight: 600; }
+.shot { display: block; } .shot img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #f7f7f8; }
+
+/* hero */
+.hero { background: var(--amber); color: var(--ink); padding-bottom: clamp(150px, 23vw, 330px); }
+nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; }
+.logo { display: inline-flex; align-items: center; gap: 11px; font: 780 24px/1 var(--head); font-stretch: 108%; letter-spacing: -.03em; text-decoration: none; }
+.bee { width: 42px; height: 27px; } .bee .band { fill: #fff; stroke: #fff; }
+.links { display: flex; align-items: center; gap: 28px; font-weight: 500; font-size: 16px; } .links a { text-decoration: none; padding: 8px 0; } .links a:hover { text-decoration: underline; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 60px); align-items: start; padding: clamp(36px, 5vw, 72px) 0 clamp(36px, 4.5vw, 60px); }
+.hero .lede { margin-top: 6px; font-size: 19px; line-height: 1.55; } .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 26px; } .terms { font-size: 15px; margin-top: 16px; }
+.stage { margin-top: calc(-1 * clamp(150px, 23vw, 330px)); } .stage img { border: 0; border-radius: 14px; box-shadow: 0 0 0 1px rgba(22,18,10,.14), 0 30px 70px -28px rgba(60,38,0,.5); }
+.note { color: var(--muted); font-size: 14.5px; margin-top: 14px; }
+.agents { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 34px; list-style: none; margin: 46px 0 0; padding: 0; font-weight: 600; } .agents li { display: flex; align-items: center; gap: 10px; } .agents .lead { color: var(--muted); font-weight: 400; }
+
+section { padding: clamp(84px, 10vw, 150px) 0 0; }
+
+/* one task, four steps on one lane */
+.lane { list-style: none; margin: clamp(44px, 5vw, 76px) 0 0; padding: 0; counter-reset: s; }
+.lane li { display: grid; grid-template-columns: 56px minmax(0, 1fr) minmax(0, 1.45fr); column-gap: clamp(20px, 3vw, 44px); padding-bottom: clamp(56px, 7vw, 104px); position: relative; counter-increment: s; }
+.lane li::before { content: counter(s); grid-row: 1; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--amber); color: var(--ink); font: 780 24px/1 var(--head); position: relative; z-index: 1; }
+.lane li::after { content: ""; position: absolute; left: 25px; top: 56px; bottom: 0; width: 6px; background: var(--amber); } .lane li:last-child { padding-bottom: 0; } .lane li:last-child::after { display: none; }
+.lane .say { padding-top: 10px; } .lane .say p { color: var(--muted); margin-top: 14px; } .lane .say p + p { margin-top: 12px; }
+@media (min-width: 961px) { .lane .say > div { position: sticky; top: 40px; } }
+.stack { display: grid; gap: 14px; }
+
+/* team, limits, memory */
+.team-shot { margin-top: clamp(36px, 4vw, 56px); }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.pair .sub { font-size: 18px; } .pair .sub + .sub { margin-top: 14px; } .pair.flip > :first-child { order: 2; }
+
+/* dark band */
+.night { background: var(--dark); color: #f2f2f3; margin-top: clamp(90px, 11vw, 160px); padding: clamp(76px, 9vw, 130px) 0 0; overflow: hidden; }
+.night .sub { color: #b0b0b7; } .night .shot img { border-color: #2c2c31; border-bottom: 0; border-radius: 14px 14px 0 0; background: #0b0b0c; }
+.night dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin: clamp(36px, 4vw, 56px) 0; } .night dt { font-weight: 600; } .night dd { margin: 6px 0 0; color: #b0b0b7; font-size: 16px; line-height: 1.5; }
+
+/* terminal + rest */
+.cmds { margin: clamp(32px, 4vw, 52px) 0 0; border-top: 1px solid var(--line); } .cmds > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid var(--line); align-items: baseline; } .cmds dt { font-weight: 600; } .cmds dd { margin: 0; overflow-wrap: anywhere; } .cmds code { font-size: 15px; }
+.also { columns: 2; column-gap: 64px; margin: clamp(32px, 4vw, 48px) 0 0; } .also p { break-inside: avoid; padding-bottom: 22px; color: var(--muted); } .also b { color: var(--text); font-weight: 600; }
+
+/* pricing */
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: clamp(32px, 4vw, 52px); }
+.plan { border: 1px solid var(--line); border-radius: 16px; padding: clamp(24px, 3vw, 38px); display: flex; flex-direction: column; } .plan.pro { background: var(--amber); border-color: var(--amber); color: var(--ink); }
+.name { font-weight: 600; } .price { font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -.04em; margin: 12px 0 10px; } .price small { font: 500 17px var(--body); letter-spacing: 0; }
+.plan ul { list-style: none; margin: 22px 0 28px; padding: 0; display: grid; gap: 9px; } .plan li { padding-left: 28px; position: relative; } .plan li::before { content: ""; position: absolute; left: 3px; top: .45em; width: 13px; height: 7px; border: solid currentColor; border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.plan .btn { width: 100%; } .plan > .btn, .trial-form { margin-top: auto; } .buynote { font-size: 14.5px; margin-top: 14px; }
+.trial-form .row { display: flex; gap: 10px; } .trial-form .btn { width: auto; white-space: nowrap; } .trial-form input[type=email] { flex: 1; min-width: 0; min-height: 52px; padding: 0 16px; border: 1px solid #8b8d94; border-radius: 10px; font: 17px var(--body); color: var(--text); background: #fff; }
+.trial-form label.f { display: block; font-weight: 600; margin-bottom: 8px; } .trial-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; } .trial-msg { font-size: 15px; min-height: 1.6em; margin-top: 10px; } .trial-msg.ok { color: #1c7a4a; } .trial-msg.err { color: #b3261e; }
+
+/* install, faq */
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.install-row { margin-bottom: 22px; } .install-row > b { display: block; font-weight: 600; margin-bottom: 8px; }
+.cmd { display: flex; align-items: center; gap: 12px; background: var(--dark); color: #f2f2f3; border-radius: 10px; padding: 14px 14px 14px 18px; } .cmd code { flex: 1; min-width: 0; font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; } .cmd .prompt { color: var(--amber); user-select: none; margin-right: 10px; } .cmd .c { color: #a6a6ad; }
+.copy-cmd { min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid #3a3a3f; background: #1d1d20; color: #f2f2f3; font: 500 14px var(--body); cursor: pointer; } .copy-cmd:hover { background: #2b2b30; }
+.after p { color: var(--muted); margin-top: 16px; } .after p b { color: var(--text); }
+details { border-bottom: 1px solid var(--line); } details:first-child { border-top: 1px solid var(--line); } summary { cursor: pointer; list-style: none; font-weight: 600; font-size: 18px; padding: 19px 40px 19px 0; position: relative; } summary::-webkit-details-marker { display: none; } summary::after { content: "+"; position: absolute; right: 6px; top: 14px; font-size: 26px; font-weight: 400; line-height: 1.4; } details[open] summary::after { content: "\2212"; } details p { color: var(--muted); padding: 0 40px 22px 0; max-width: 68ch; }
+footer { margin-top: clamp(90px, 11vw, 150px); background: var(--amber); color: var(--ink); } footer .wrap { padding: clamp(48px, 6vw, 84px) 0 34px; } .foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; } .foot-small { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: clamp(40px, 5vw, 72px); font-size: 15px; } .foot-small span { margin-right: auto; }
+
+@media (max-width: 960px) {
+  .hero-grid, .pair, .two { grid-template-columns: minmax(0, 1fr); } .pair.flip > :first-child { order: 0; } .hero-grid { align-items: start; }
+  .lane li { grid-template-columns: 44px minmax(0, 1fr); column-gap: 16px; } .lane li::before { width: 44px; height: 44px; font-size: 19px; } .lane li::after { left: 20px; width: 4px; top: 44px; } .lane .say { padding-top: 6px; } .lane .see { grid-column: 2; margin-top: 22px; }
+  .night dl { grid-template-columns: 1fr 1fr; } .trial-form .row { flex-direction: column; } .trial-form .btn { width: 100%; } .trial-form input[type=email] { flex: none; }
 }
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/fonts/space-grotesk-4ecc7e89b7.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 32px); } .links { gap: 18px; } .links .wide { display: none; } .logo { font-size: 21px; } .bee { width: 36px; height: 23px; }
+  .lane li { grid-template-columns: minmax(0, 1fr); } .lane li::after { display: none; } .lane .say { padding-top: 14px; } .lane .see { grid-column: 1; }
+  .plans, .cmds > div { grid-template-columns: minmax(0, 1fr); } .also { columns: 1; } .trial-form .row { flex-direction: column; } .trial-form .btn, .cta .btn { width: 100%; } .night dl { gap: 22px; }
+  .cmd { align-items: flex-start; } .cmd code { font-size: 14px; }
 }
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/fonts/space-grotesk-c0b2233dc1.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/fonts/space-grotesk-4ecc7e89b7.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/fonts/space-grotesk-c0b2233dc1.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Space Grotesk';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/fonts/space-grotesk-4ecc7e89b7.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-  </style>
-  <style>
-    :root {
-      --bg: #070a10;
-      --panel: #0c121c;
-      --panel-2: #101826;
-      --line: #1a2332;
-      --line-2: #24304299;
-      --ink: #e8eef6;
-      --muted: #94a2b6;
-      --faint: #5f6c80;
-      --cyan: #f5a524;
-      --cyan-dim: #f5a52422;
-      --amber: #fff1d6;
-      --green: #3ddc97;
-      --red: #ff6b6b;
-      --mono: "JetBrains Mono", ui-monospace, monospace;
-      --head: "Space Grotesk", "Inter", system-ui, sans-serif;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.65 "Inter", system-ui, -apple-system, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-    a { color: var(--cyan); text-decoration: none; }
-    a:hover { text-decoration: underline; text-underline-offset: 3px; }
-    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-    .narrow > * { max-width: 740px; }
-    code { font-family: var(--mono); }
-
-    /* Backdrop: a faint grid with a radar sweep behind the hero. */
-    .sky { position: relative; isolation: isolate; overflow: hidden; }
-    .sky::before {
-      content: ""; position: absolute; inset: 0; z-index: -2;
-      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
-      background-size: 56px 56px;
-      mask-image: radial-gradient(ellipse 80% 70% at 70% 40%, #000 20%, transparent 75%);
-      opacity: .55;
-    }
-    .radar { position: absolute; z-index: -1; right: -180px; top: -40px; width: 760px; height: 760px; pointer-events: none; opacity: .9; }
-    .radar .sweep { transform-origin: 380px 380px; animation: sweep 9s linear infinite; }
-    @keyframes sweep { to { transform: rotate(360deg); } }
-
-    nav { display: flex; justify-content: space-between; align-items: center; padding: 22px 0; font-size: 14px; }
-    nav .mark { display: flex; align-items: center; gap: 10px; font: 600 16px var(--head); color: var(--ink); letter-spacing: -.01em; }
-    nav .links { display: flex; gap: 22px; }
-    nav .links a { color: var(--muted); }
-    nav .links a:hover { color: var(--ink); text-decoration: none; }
-
-    .hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; padding: 48px 0 72px; }
-    .hero > * { min-width: 0; }
-    .eyebrow { display: inline-flex; align-items: center; gap: 8px; font: 500 12px var(--mono); color: var(--cyan); letter-spacing: .12em; text-transform: uppercase; }
-    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px #3ddc9722; }
-    h1 { font: 700 clamp(48px, 7.4vw, 84px)/.98 var(--head); letter-spacing: -.035em; margin: 18px 0 20px; }
-    h1 span { color: var(--cyan); }
-    .lede { font-size: 18.5px; color: var(--muted); max-width: 34ch; }
-    .lede strong { color: var(--ink); font-weight: 600; }
-    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid transparent; cursor: pointer; font-family: inherit; }
-    .btn:hover { text-decoration: none; }
-    .btn-main { background: var(--cyan); color: #04121a; }
-    .btn-main:hover { background: #ffb840; }
-    .btn-line { border-color: var(--line); color: var(--ink); background: var(--panel); }
-    .btn-line:hover { border-color: var(--faint); }
-    .meta { margin-top: 18px; font: 12.5px var(--mono); color: var(--faint); }
-
-    /* Terminal: plays back real Hivelane output. Folders, ids and numbers are an example. */
-    .term { background: #05080d; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 40px 80px -40px #000, 0 0 0 1px #ffffff05 inset; overflow: hidden; }
-    .term-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel); }
-    .term-bar i { width: 10px; height: 10px; border-radius: 50%; background: #243042; }
-    .tabs { display: flex; gap: 4px; margin-left: 12px; }
-    .tabs button { font: 500 12px var(--mono); color: var(--faint); background: none; border: 1px solid transparent; border-radius: 6px; padding: 3px 10px; cursor: pointer; }
-    .tabs button[aria-selected="true"] { color: var(--cyan); border-color: var(--line); background: #05080d; }
-    .term pre { font: 13px/1.75 var(--mono); padding: 18px 20px 20px; min-height: 330px; white-space: pre-wrap; word-break: break-word; color: #c9d4e3; }
-    .term .p { color: var(--cyan); user-select: none; }
-    .term .d { color: var(--faint); }
-    .term .w { color: var(--amber); }
-    .term .g { color: var(--green); }
-    .term .k { color: var(--ink); font-weight: 600; }
-    .caret { display: inline-block; width: 8px; height: 15px; background: var(--cyan); vertical-align: -2px; animation: blink 1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
-    .term-note { font: 11.5px var(--mono); color: var(--faint); margin-top: 10px; text-align: right; }
-
-    section { padding: 80px 0; border-top: 1px solid var(--line); }
-    .kicker { font: 500 12px var(--mono); color: var(--cyan); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
-    h2 { font: 600 clamp(30px, 4.4vw, 44px)/1.08 var(--head); letter-spacing: -.025em; margin-bottom: 14px; }
-    h2 span { color: var(--muted); }
-    .sub { color: var(--muted); max-width: 62ch; margin-bottom: 36px; }
-
-    /* Flight strips: the three jobs Hivelane does. */
-    .strips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .strip { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
-    .strip-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 18px; border-bottom: 1px dashed var(--line); font: 500 11.5px var(--mono); letter-spacing: .1em; color: var(--faint); }
-    .strip-head b { color: var(--cyan); font-weight: 600; }
-    .strip.amber .strip-head b { color: var(--amber); }
-    .strip.green .strip-head b { color: var(--green); }
-    .strip-body { padding: 20px 18px 22px; border-left: 3px solid var(--cyan); flex: 1; }
-    .strip.amber .strip-body { border-left-color: var(--amber); }
-    .strip.green .strip-body { border-left-color: var(--green); }
-    .strip h3 { font: 600 20px var(--head); letter-spacing: -.01em; margin-bottom: 6px; }
-    .strip p { color: var(--muted); font-size: 15px; }
-    .list { list-style: none; margin-top: 14px; display: grid; gap: 7px; font-size: 14px; color: var(--muted); }
-    .list li { display: flex; gap: 10px; }
-    .list li::before { content: "›"; color: var(--cyan); font-family: var(--mono); flex: none; }
-    .strip.amber .list li::before { color: var(--amber); }
-    .strip.green .list li::before { color: var(--green); }
-    .list code, .box code, .steps code, .after code, .faq code, code.inline { font-size: 12.5px; background: #05080d; border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; color: var(--ink); }
-
-    /* Review loop: text on the left, an example run on the right. */
-    .loop { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
-    .loop > * { min-width: 0; }
-    .loop .sub { margin-bottom: 20px; }
-    .loop .term-bar span { font: 500 12px var(--mono); color: var(--faint); margin-left: 8px; }
-    .loop .term pre { min-height: 0; }
-
-    /* Discussion: the chat page of a real run, shortened. */
-    .loop.talk { align-items: start; }
-    .talk .cmd { margin-top: 22px; }
-    .chat { display: grid; gap: 14px; padding: 18px; font-size: 14.5px; line-height: 1.55; }
-    .chat .round { font-size: 12.5px; color: var(--faint); text-align: center; }
-    .chat .m { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 2px 10px; }
-    .chat .m > i { grid-row: 1 / span 2; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font: 600 13px var(--head); color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
-    .chat .m > div { font-size: 13px; color: var(--faint); } .chat .m > div b { color: var(--c); font-weight: 600; margin-right: 6px; font-size: 14px; }
-    .chat .m p { width: fit-content; background: var(--panel); border: 1px solid var(--line); border-radius: 4px 12px 12px 12px; padding: 9px 13px; color: #c9d4e3; }
-    .chat .m p small { display: block; margin-top: 6px; font-size: 12.5px; color: var(--faint); } .chat .m p small b { color: var(--ink); font-weight: 600; }
-    .chat .r { --c: var(--cyan); } .chat .a { --c: var(--green); } .chat .s { --c: var(--amber); }
-    .chat .me { justify-self: end; max-width: 88%; background: #16304a; color: var(--ink); border-radius: 12px 4px 12px 12px; padding: 9px 13px; }
-    .chat .sum { border-top: 1px solid var(--line); padding-top: 12px; font-size: 13.5px; color: var(--muted); }
-
-    .steps { list-style: none; counter-reset: step; display: grid; gap: 12px; }
-    .steps li { counter-increment: step; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px 18px 64px; position: relative; color: var(--muted); font-size: 15px; }
-    .steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 20px; top: 18px; font: 600 13px var(--mono); color: var(--cyan); }
-    .steps strong { color: var(--ink); font-weight: 600; }
-
-    .box { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-    .box > div { background: var(--panel); padding: 24px 22px; }
-    .box h3 { font: 600 16px var(--head); margin-bottom: 6px; display: flex; flex-wrap: wrap; column-gap: 10px; align-items: baseline; }
-    .box h3 i { font: 500 11px var(--mono); font-style: normal; color: var(--faint); }
-    .box p { color: var(--muted); font-size: 14.5px; }
-    .box .new h3 i { color: var(--green); }
-
-    .agents-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-    .agent { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 11px 18px; font: 500 14px var(--mono); color: var(--ink); }
-    .agent.main { border-color: #f5a52455; background: #f5a52410; }
-    .agent .ai { display: inline-flex; color: var(--ink); }
-
-    .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .plan { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 30px; display: flex; flex-direction: column; }
-    .plan.pro { border-color: #f5a52466; background: linear-gradient(180deg, #f5a52412, var(--panel) 45%); }
-    .plan .name { font: 500 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
-    .plan.pro .name { color: var(--cyan); }
-    .plan .price { font: 700 48px/1 var(--head); letter-spacing: -.03em; margin: 14px 0 6px; }
-    .plan .price small { font: 400 15px "Inter", sans-serif; color: var(--faint); letter-spacing: 0; }
-    .plan .note { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
-    .plan ul { list-style: none; display: grid; gap: 10px; margin-bottom: 26px; font-size: 15px; }
-    .plan li { display: flex; gap: 10px; align-items: baseline; }
-    .plan li::before { content: "✓"; color: var(--green); font-weight: 700; flex: none; }
-    .plan.pro li::before { color: var(--cyan); }
-    .plan .btn { margin-top: auto; justify-content: center; }
-    .plan .buynote { margin-top: 12px; font-size: 13px; color: var(--faint); text-align: center; }
-
-    .trial-form { margin-top: auto; display: grid; gap: 10px; }
-    .trial-form .row { display: flex; gap: 8px; }
-    .trial-form input[type=email] { flex: 1; min-width: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; font: 15px "Inter", sans-serif; background: #05080d; color: var(--ink); }
-    .trial-form input[type=email]::placeholder { color: var(--faint); }
-    .trial-form input[type=email]:focus { outline: 2px solid var(--cyan); outline-offset: 1px; border-color: transparent; }
-    .trial-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-    .trial-msg { font-size: 14px; min-height: 1.4em; }
-    .trial-msg.ok { color: var(--green); }
-    .trial-msg.err { color: var(--red); }
-
-    .install { background: #05080d; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px 14px 20px; font: 14px/1.85 var(--mono); color: var(--ink); display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-    .install code { background: none; border: 0; padding: 0; font: inherit; color: inherit; overflow-x: auto; white-space: pre-wrap; word-break: break-all; }
-    .install .prompt { color: var(--cyan); user-select: none; margin-right: 10px; }
-    .install .c { color: var(--faint); }
-    .copy-cmd { flex: none; padding: 6px 12px; border-radius: 7px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font: 500 12px var(--mono); cursor: pointer; }
-    .copy-cmd:hover { border-color: var(--cyan); color: var(--ink); }
-    .after p { color: var(--muted); max-width: 64ch; }
-    .after p + p, .after .install + p { margin-top: 12px; }
-    .after h3 { font: 600 17px var(--head); margin: 30px 0 8px; }
-
-    .faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
-    .faq summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; color: var(--cyan); font: 400 18px var(--mono); }
-    .faq details[open] summary::after { content: "–"; }
-    .faq p { color: var(--muted); margin-top: 10px; max-width: 66ch; }
-
-    footer { padding: 40px 0 56px; border-top: 1px solid var(--line); font-size: 14px; color: var(--faint); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-    footer a { color: var(--muted); }
-
-    @media (max-width: 900px) {
-      .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 24px; }
-      .lede { max-width: none; }
-      .strips, .plans, .box, .loop { grid-template-columns: 1fr; }
-      .radar { right: -320px; top: 120px; }
-    }
-    @media (max-width: 480px) {
-      nav .links a.hide-sm { display: none; }
-      .term pre { font-size: 11.5px; padding: 14px; min-height: 360px; }
-      .tabs { margin-left: 6px; }
-      .tabs button { padding: 3px 7px; }
-      .term-bar i:nth-child(n+2) { display: none; }
-      .trial-form .row { flex-direction: column; }
-      section { padding: 64px 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .radar .sweep, .caret { animation: none; }
-    }
+@media (max-width: 420px) { .night dl { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
   </style>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hivelane","url":"https://yuvaanlabs.com/hivelane/","publisher":{"@type":"Organization","name":"Yuvaan Labs","url":"https://yuvaanlabs.com/"},"description":"Air traffic control for your coding agents: your main agent stays in charge while Hivelane routes tasks to the right agent, isolates workers in git worktrees, hands work on when a seat runs low and keeps one shared memory.","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, Linux, macOS","offers":[{"@type":"Offer","name":"Founders Edition","price":"29","priceCurrency":"USD"}],"author":{"@type":"Person","name":"Aditya Arya","url":"https://adityarya.dev/"}}
+  {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hivelane", "url": "https://yuvaanlabs.com/hivelane/", "publisher": {"@type": "Organization", "name": "Yuvaan Labs", "url": "https://yuvaanlabs.com/"}, "description": "Makes your coding agents work as one team: they discuss a plan, write, review each other, hand work on at usage limits and share one memory, from a control room on your machine.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, Linux, macOS", "offers": [{"@type": "Offer", "name": "Founders Edition", "price": "29", "priceCurrency": "USD"}], "author": {"@type": "Person", "name": "Aditya Arya", "url": "https://adityarya.dev/"}}
   </script>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Hivelane?", "acceptedAnswer": {"@type": "Answer", "text": "Hivelane is air traffic control for your coding agents. Your main agent stays in charge while Hivelane routes each task to the agent that fits it, runs workers in their own git worktrees, hands work on when a seat runs low, and keeps one shared memory. Built around Claude Code and Codex. Local-first. Windows, Linux and macOS (Apple silicon). 7-day trial, no card."}}, {"@type": "Question", "name": "Which coding agents does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code, OpenAI Codex, Cursor Agent, Antigravity CLI and Grok CLI. hivelane setup finds the ones already on your machine and connects them, and routing is built around Claude Code and Codex. Each worker runs in its own git worktree with file locks, so two agents don't edit the same files."}}, {"@type": "Question", "name": "Do I need an API key?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hivelane runs each task through the agent CLIs already installed and signed in on your machine, so it doesn't ask for a model API key. The only key you enter is Hivelane's own: the free 7-day trial key or the one you buy."}}, {"@type": "Question", "name": "Is Hivelane a replacement for Claude Code or Codex?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hivelane is not another coding agent: you keep talking to the CLI you like, and Hivelane sits on top of it, routing pieces of the job to the other agents on your machine. hivelane setup connects the CLIs already installed, and if you stop using Hivelane, Claude Code and Codex keep running exactly as they did."}}, {"@type": "Question", "name": "How is this different from running two agent terminals myself?", "acceptedAnswer": {"@type": "Answer", "text": "You keep one conversation. Your main agent stays in charge and Hivelane does the routing, so you don't copy context between terminals: the next agent starts from the goal, the diff and the last checkpoint, and every agent reads the same memory. You still approve what lands, and Hivelane never merges on its own."}}, {"@type": "Question", "name": "Does Hivelane send my code or prompts anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hivelane is local-first. Routing, memory and checkpoints stay on your machine; if you turn on server sync, facts go to your own server over SSH. Usage is read from the sign-in your agent CLIs already keep, the same way the CLI reads it. The only thing Hivelane itself sends is the license check to Dodo Payments, at most once a day: your key and your computer's name. Handoff data has access tokens and credentials stripped out."}}, {"@type": "Question", "name": "What happens when the trial ends?", "acceptedAnswer": {"@type": "Answer", "text": "The Hivelane tools, dispatch and hivelane resume stop with a message, and the session hooks go quiet. Codex and Claude Code keep running exactly as they did without Hivelane. You get a reminder mail a day before."}}, {"@type": "Question", "name": "Does it pick the next agent for me?", "acceptedAnswer": {"@type": "Answer", "text": "In a live Claude Code or Codex session, no: it shows the agents that can take over and how much each has left, and you choose. Background jobs started with --on-limit handoff move to the next agent on their own. The seat that ran low is never picked."}}, {"@type": "Question", "name": "Do I need a local model?", "acceptedAnswer": {"@type": "Answer", "text": "Only for two memory features: searching past decisions by meaning and merging similar facts. Those use a model you run yourself, such as Ollama, so nothing leaves your machine. Everything else works without one."}}, {"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Founders Edition is one payment: $29 for the first 100 buyers, then $49. One key works on 2 machines."}}, {"@type": "Question", "name": "What if I'm offline?", "acceptedAnswer": {"@type": "Answer", "text": "Hivelane keeps working for 7 days without a connection. The license is checked at most once a day."}}, {"@type": "Question", "name": "Does it work on Mac and Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Windows, Linux and Macs with Apple silicon (M1 or newer) each have a one-line installer, built and tested on every release."}}, {"@type": "Question", "name": "Will it merge code on its own?", "acceptedAnswer": {"@type": "Answer", "text": "No. If you turn on pull requests for finished tasks, Hivelane opens the PR and stops there. It won't publish when checks fail or when the diff looks like it contains a secret."}}]}
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Hivelane?", "acceptedAnswer": {"@type": "Answer", "text": "Hivelane makes your coding agents work as one team. Your main agent stays in charge while Hivelane routes each task to the agent that fits it, lets agents discuss a plan and review each other's code, hands work on when one reaches its limit, and keeps one shared memory. It runs on your own machine: Windows, Linux and macOS (Apple silicon)."}}, {"@type": "Question", "name": "Which coding agents does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code, OpenAI Codex, OpenCode, Grok CLI and Antigravity CLI. hivelane setup finds the ones already on your machine and connects them. A code change you start from the control room runs on its own branch in its own git worktree, so two agents don't edit the same files."}}, {"@type": "Question", "name": "Do I need an API key?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hivelane runs each task through the agent CLIs already installed and signed in on your machine, so it doesn't ask for a model API key. The only key you enter is Hivelane's own: the free 7-day trial key or the one you buy."}}, {"@type": "Question", "name": "Is it a replacement for Claude Code or Codex?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hivelane is not another coding agent: you keep talking to the CLI you like, and Hivelane sits on top of it. If you stop using Hivelane, Claude Code and Codex keep running exactly as they did."}}, {"@type": "Question", "name": "How is this different from running two agent terminals myself?", "acceptedAnswer": {"@type": "Answer", "text": "You don't copy context between them. The next agent starts from the goal, the diff and the last checkpoint, every agent reads the same memory, and reviews go back to the writer without you in the middle."}}, {"@type": "Question", "name": "Does Hivelane send my code, prompts or voice anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Jobs, memory and checkpoints stay on your machine, and speech is turned into text in the browser on your computer. If you turn on server sync, facts go to your own server over SSH. Your agents talk to their own providers, as they do without Hivelane. Hivelane itself makes the license check with Dodo Payments, at most once a day, with your key and your computer's name, and once a day it looks up the newest version on yuvaanlabs.com."}}, {"@type": "Question", "name": "Will it merge code on its own?", "acceptedAnswer": {"@type": "Answer", "text": "No. A change waits on its own branch until you bring it into your project, and then it is there uncommitted, like your own edits. If you turn on pull requests for finished tasks, Hivelane opens the PR and stops there."}}, {"@type": "Question", "name": "Does it pick the next agent for me at a limit?", "acceptedAnswer": {"@type": "Answer", "text": "In a live Claude Code or Codex session, no: it shows the agents that can take over and how much each has left, and you choose. Background jobs started with --on-limit handoff move to the next agent on their own."}}, {"@type": "Question", "name": "Do I need a local model?", "acceptedAnswer": {"@type": "Answer", "text": "Only for two memory features: searching past decisions by meaning and merging similar facts. Those use a model you run yourself, such as Ollama. Everything else works without one."}}, {"@type": "Question", "name": "What happens when the trial ends?", "acceptedAnswer": {"@type": "Answer", "text": "Hivelane's own tools stop with a message. Codex and Claude Code keep running exactly as they did without it. You get a reminder mail a day before."}}, {"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Founders Edition is one payment: $29 for the first 100 buyers, then $49. One key works on 2 machines, and it keeps working for 7 days without a connection."}}]}
   </script>
   <script defer data-website-id="6p312f2t1g455f6y" src="https://analytics.yuvaanlabs.com/js/script.js"></script>
 </head>
 <body>
-  <div class="sky">
-    <svg class="radar" viewBox="0 0 760 760" aria-hidden="true">
-      <defs>
-        <radialGradient id="rg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f5a524" stop-opacity=".10"/><stop offset="1" stop-color="#f5a524" stop-opacity="0"/></radialGradient>
-        <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5a524" stop-opacity="0"/><stop offset="1" stop-color="#f5a524" stop-opacity=".22"/></linearGradient>
-      </defs>
-      <circle cx="380" cy="380" r="370" fill="url(#rg)"/>
-      <g fill="none" stroke="#f5a524" stroke-opacity=".12">
-        <circle cx="380" cy="380" r="120"/><circle cx="380" cy="380" r="240"/><circle cx="380" cy="380" r="360"/>
-        <path d="M380 20v720M20 380h720"/>
-      </g>
-      <path class="sweep" d="M380 380 L740 380 A360 360 0 0 0 634 125 Z" fill="url(#sw)"/>
-      <g>
-        <circle cx="520" cy="250" r="4" fill="#3ddc97"/><circle cx="280" cy="520" r="4" fill="#fff1d6"/><circle cx="600" cy="470" r="4" fill="#f5a524"/>
-      </g>
-    </svg>
-
-    <div class="wrap">
-      <nav>
-        <a class="mark" href="/" aria-label="Yuvaan Labs home"><img src="/brand/horizontal-white.svg" alt="Yuvaan Labs" height="26" style="display:block;opacity:.85"></a>
-        <div class="links">
-          <a class="hide-sm" href="#how">How it works</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#install">Install</a>
-          <a href="download/">Download</a>
-          <a href="./zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
-        </div>
-      </nav>
-
-      <header class="hero">
-        <div>
-          <div class="eyebrow">For people who run more than one coding agent</div>
-          <h1 style="display:flex;align-items:center;gap:14px"><svg width="56" height="56" viewBox="14 -144 820 820" aria-hidden="true" style="flex:none;margin-left:-4px"><defs><linearGradient id="hhga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc85a"/><stop offset="1" stop-color="#e88a0c"/></linearGradient><linearGradient id="hhgw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffe9c4"/></linearGradient><radialGradient id="hhgl" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f5a524" stop-opacity="0.35"/><stop offset="1" stop-color="#f5a524" stop-opacity="0"/></radialGradient><filter id="hhsh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity="0.55"/></filter></defs><ellipse cx="424" cy="262" rx="420" ry="330" fill="url(#hhgl)"/><g stroke-linejoin="round" stroke-width="22" filter="url(#hhsh)"><path fill="url(#hhga)" stroke="url(#hhga)" d="M60 70 L160 70 Q236 82 274 148 Q284 168 264 200 L228 248 Q212 268 192 254 L50 132 Q30 112 32 90 Q34 70 60 70 Z"/><path fill="url(#hhga)" stroke="url(#hhga)" d="M 788.0 70 L 688.0 70 Q 612.0 82 574.0 148 Q 564.0 168 584.0 200 L 620.0 248 Q 636.0 268 656.0 254 L 798.0 132 Q 818.0 112 816.0 90 Q 814.0 70 788.0 70 Z"/><path fill="url(#hhga)" stroke="url(#hhga)" d="M424 34 L496 75.6 L496 126.4 L424 168 L352 126.4 L352 75.6 Z"/><path fill="url(#hhgw)" stroke="url(#hhgw)" d="M322 186 L424 220 L526 186 L526 226 L424 276 L322 226 Z"/><path fill="url(#hhga)" stroke="url(#hhga)" d="M286 276 L424 334 L562 276 L562 320 L424 400 L286 320 Z"/><path fill="url(#hhga)" stroke="url(#hhga)" d="M300 402 L424 458 L548 402 L548 444 L424 516 L300 444 Z"/><path d="M70 82 L160 82 Q220 92 252 140" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="10" stroke-linecap="round"/><path d="M778 82 L688 82 Q628 92 596 140" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="10" stroke-linecap="round"/></g></svg><span style="color:inherit">Hive<span>lane</span></span></h1>
-          <p class="lede"><strong>Air traffic control for Claude Code, Codex and the rest of your fleet.</strong> The agent you talk to stays in charge. Hivelane sends each task to the agent that fits it, keeps them out of each other's files, and hands the work on when a seat runs low.</p>
-          <div class="cta">
-            <a class="btn btn-main" href="#pricing" data-umami-event="hl-hero-trial">Start the 7-day trial</a>
-            <a class="btn btn-line" href="#how" data-umami-event="hl-hero-how">How it works →</a>
-          </div>
-          <p class="meta">v1.4.1 · Local-first · Windows · Linux · macOS · no card for the trial · <a href="download/">Direct downloads</a></p>
-          <a class="ph-badge" href="https://www.producthunt.com/products/hivelane?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-hivelane" target="_blank" rel="noopener noreferrer" data-umami-event="hl-hero-ph" style="display:inline-block;margin-top:18px"><img alt="Hivelane - Air traffic control for your coding agents | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1283185&amp;theme=dark"></a>
-        </div>
-        <div>
-          <div class="term" role="region" aria-label="Terminal demo of Hivelane: routing a task, handing a paused task to another agent, and the shared memory">
-            <div class="term-bar">
-              <i></i><i></i><i></i>
-              <div class="tabs" role="tablist">
-                <button role="tab" aria-selected="true" data-scene="0">route</button>
-                <button role="tab" aria-selected="false" data-scene="1">handoff</button>
-                <button role="tab" aria-selected="false" data-scene="2">memory</button>
-              </div>
-            </div>
-<pre id="term-out"><span class="p">$</span> hivelane-dispatch run auto "add tests for the refund flow" --capability coding --worktree --background
-<span class="g">AUTO ROUTE:</span> Selected codex because it is installed and matched: coding; routing priority 80; 38% used vs claude 61%. Local effort medium.
-Started background job 20261014101702-b7c2e1 (agent: codex).
-<span class="d">worktree: C:\dev\.hivelane-wt\20261014101702-b7c2e1</span></pre>
-          </div>
-          <p class="term-note">Real Hivelane output. Folders, ids and numbers are an example.</p>
-        </div>
-      </header>
-    </div>
-  </div>
-
-  <section id="how">
-    <div class="wrap">
-      <div class="kicker">How it works</div>
-      <h2>One agent in charge. <span>The rest on call.</span></h2>
-      <p class="sub">You keep talking to the CLI you like. Through Hivelane it can hand pieces of the job to the other agents on your machine, wait for the result, and check it. You approve what lands.</p>
-      <div class="strips">
-        <div class="strip">
-          <div class="strip-head"><b>RTE</b><span>01 · ORCHESTRATE</span></div>
-          <div class="strip-body">
-            <h3>Orchestrate</h3>
-            <p>Your main agent delegates, and Hivelane routes each task to the installed agent whose strengths match it.</p>
-            <ul class="list">
-              <li>Routing by capability: coding, review, research, audit</li>
-              <li>Effort set low, medium or high from the task</li>
-              <li>Each worker in its own git worktree, with file locks</li>
-              <li>Workers can't delegate again, so nothing runs away</li>
-            </ul>
-          </div>
-        </div>
-        <div class="strip amber">
-          <div class="strip-head"><b>HND</b><span>02 · NEVER STALL</span></div>
-          <div class="strip-body">
-            <h3>Never stall</h3>
-            <p>When a seat nears its limit, the work moves on. In a live session you get a warning and pick who takes over. Background jobs move to the next agent on their own.</p>
-            <ul class="list">
-              <li>Usage read the way each CLI reads it</li>
-              <li>The next agent starts from the goal, the diff and the last checkpoint</li>
-              <li><code>hivelane resume</code> from any terminal</li>
-              <li>Says "usage unknown" instead of inventing a number</li>
-            </ul>
-          </div>
-        </div>
-        <div class="strip green">
-          <div class="strip-head"><b>MEM</b><span>03 · REMEMBER</span></div>
-          <div class="strip-body">
-            <h3>Remember</h3>
-            <p>One memory shared by every agent and every session, local-first: it lives in a database on your machine. The next agent knows why, not only what changed.</p>
-            <ul class="list">
-              <li>Checkpoints and decisions saved as agents work</li>
-              <li>Search past decisions by meaning, with a local model such as Ollama</li>
-              <li>Similar facts merged only after you see a preview, with undo</li>
-              <li>Optional sync across machines via your own server</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="discuss">
-    <div class="wrap loop talk">
-      <div>
-        <div class="kicker">Discuss · new in 1.2.0</div>
-        <h2>Let them argue <span>before anyone writes code.</span></h2>
-        <p class="sub">Ask a question. Two or three agents from different providers read your code and answer alone, then pick holes in each other's plans. One of them writes the final plan. You watch it as a group chat, and you can join in.</p>
-        <ul class="list">
-          <li>Answers come in blind, so nobody just agrees with the first idea</li>
-          <li>They can wait for you after the answers, so your say reaches all of them</li>
-          <li>Hivelane counts who chose which plan. If they split, you decide</li>
-          <li>You can give your agents names of your own</li>
-          <li>No code is changed. The review loop below can build the plan</li>
-        </ul>
-        <p class="cmd"><code class="inline">hivelane-dispatch discuss "question" --chat</code></p>
-      </div>
-      <div>
-        <div class="term" role="region" aria-label="A real Hivelane discussion, shortened: three agents answer, the human speaks, and two agents give up their own plan">
-          <div class="term-bar"><i></i><i></i><i></i><span>discussion</span></div>
-          <div class="chat">
-            <p class="me">People miss it when a long job finishes. How should Hivelane tell them?</p>
-            <p class="round">Everyone answers alone</p>
-            <div class="m r"><i aria-hidden="true">C</i><div><b>Claude Code</b>Plan A</div><p>Show a native desktop notification when a background job finishes or fails.</p></div>
-            <div class="m a"><i aria-hidden="true">X</i><div><b>Codex</b>Plan B</div><p>Ship opt-in native desktop notifications for completed and failed jobs.</p></div>
-            <div class="m s"><i aria-hidden="true">A</i><div><b>Antigravity</b>Plan C</div><p>Native OS notifications reach humans in other windows without a daemon or new dependency.</p></div>
-            <p class="me">On by default, please. Nobody turns on a setting they have never heard of. And one notification per discussion, not seven.</p>
-            <p class="round">They read each other's plans</p>
-            <div class="m a"><i aria-hidden="true">X</i><div><b>Codex</b>on Plan B, their own</div><p>Withdraw it. Opt-in contradicts the human requirement.<small>Goes with <b>Plan A</b> by Claude Code</small></p></div>
-            <div class="m s"><i aria-hidden="true">A</i><div><b>Antigravity</b>on Plan C, their own</div><p>Over-engineered and buggy.<small>Goes with <b>Plan A</b> by Claude Code</small></p></div>
-            <p class="sum">All agents chose the same plan. Claude Code writes the final one.</p>
-          </div>
-        </div>
-        <p class="term-note">A real run on Hivelane's own code, shortened.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="review-loop">
-    <div class="wrap loop">
-      <div>
-        <div class="kicker">Review loop</div>
-        <h2>You pay three AIs. <span>Why are you the messenger?</span></h2>
-        <p class="sub">Ask once. One agent writes the code, your tests run, and agents from other providers review the diff. What they find goes straight back to the writer. You get the finished branch, not the copy-paste.</p>
-        <ul class="list">
-          <li>An approval never overrides a failing test</li>
-          <li>Up to three rounds by default. If they still disagree, you decide</li>
-          <li>Each round is a commit on its own branch, and nothing is merged</li>
-          <li>Ask for it in plain words from Claude Code or Codex</li>
-        </ul>
-      </div>
-      <div>
-        <div class="term" role="region" aria-label="Example of a Hivelane review loop: Codex writes, Claude and Antigravity review">
-          <div class="term-bar"><i></i><i></i><i></i><span>review loop</span></div>
-<pre><span class="p">$</span> hivelane-dispatch loop "fix the date parser" --check "npm test" --writer codex --reviewer claude --reviewer agy
-<span class="g">VERDICT: PASS</span>
-
-loop: codex writes, claude, agy review
-  round 1: codex wrote, checks 1/1, <span class="w">claude: changes</span>, agy: approve
-  round 2: codex wrote, checks 1/1, <span class="g">claude: approve</span>, <span class="g">agy: approve</span>
-
-checks:
-  <span class="g">[PASS]</span> npm test 4.2s
-
-<span class="d">Nothing was merged.</span></pre>
-        </div>
-        <p class="term-note">Example run, shortened. The format is Hivelane's own.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap narrow">
-      <div class="kicker">Remote</div>
-      <h2>Laptop and server, <span>one fleet.</span></h2>
-      <p class="sub">Run agents on more than one machine? Connect them through your own server over SSH. Nothing goes through Yuvaan Labs.</p>
-      <ol class="steps">
-        <li><strong>Send work across machines.</strong> <code>hivelane submit --repo ... --agent codex --prompt "..."</code> puts a job on your server's queue. <code>hivelane worker</code> on your laptop picks it up, runs it with that agent and reports back. <code>hivelane status</code> shows where each job is. Workers commit locally if you ask, and never push.</li>
-        <li><strong>One memory on every machine.</strong> Facts your agents save go to your server, and each machine pulls the combined summary, so the agent on your laptop knows what the one on your server decided.</li>
-        <li><strong>Offline is fine.</strong> Facts wait in a local queue and go up when the connection is back.</li>
-        <li><strong>Your server, your data.</strong> A small script on the server decides where facts live: Postgres, SQLite or plain files.</li>
-      </ol>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="kicker">Also in the box</div>
-      <h2>The parts you notice <span>on the second day.</span></h2>
-      <p class="sub">Small things that keep a fleet of agents from turning into a mess.</p>
-      <div class="box">
-        <div class="new">
-          <h3>Auto handoff for background jobs <i>--on-limit handoff</i></h3>
-          <p>A background job that hits its seat limit moves itself to the next agent, in the same worktree, with its diff and checkpoint. You don't have to be there.</p>
-        </div>
-        <div>
-          <h3>Review gate and pull requests</h3>
-          <p>Finished worker jobs can be checked and opened as a PR. Hivelane never merges on its own, and won't publish when checks fail or the diff looks like it holds a secret.</p>
-        </div>
-        <div>
-          <h3>Decision holds</h3>
-          <p>When a task needs your call, the agent records a hold with the options and waits for you, instead of guessing. Holds survive restarts.</p>
-        </div>
-        <div>
-          <h3>Supervision inbox</h3>
-          <p>Background jobs report back when they finish or fail, even across a restart, so nothing ends silently.</p>
-        </div>
-        <div class="new">
-          <h3>Provider cooldowns <i>limits</i></h3>
-          <p>When a provider says the quota is gone, Hivelane notes the cooldown and stops sending that account work until it's back. <code>hivelane-dispatch limits</code> shows them.</p>
-        </div>
-        <div class="new">
-          <h3>Control room <i>dashboard</i></h3>
-          <p><code>hivelane dashboard</code> opens a page on your machine where you choose who leads, codes and reviews, start and stop jobs, give a project its rules, and see the tokens of each job. Speak a task instead of typing it, and put a finished change into your project with one button.</p>
-        </div>
-        <div>
-          <h3>Agents that talk</h3>
-          <p>An event bus lets agents publish and subscribe to each other's updates, instead of you copying messages between terminals.</p>
-        </div>
-        <div>
-          <h3>Focus overlap check</h3>
-          <p>Each agent declares what it's working on. Hivelane flags it when two local agents head for the same files.</p>
-        </div>
-        <div>
-          <h3>Setup in one command</h3>
-          <p><code>hivelane setup</code> finds the coding CLIs on your machine and connects them. <code>hivelane doctor</code> tells you what's working.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <div class="kicker">Agents</div>
-      <h2>Works with the agents <span>you already use.</span></h2>
-      <p class="sub">Built around Claude Code and Codex. <code class="inline">hivelane setup</code> finds the rest on your machine.</p>
-      <div class="agents-row" role="list" aria-label="Supported agents"><span class="agent main"><span class="ai" style="color:#d97757"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"> <path d="m3.127 10.604 3.135-1.76.053-.153-.053-.085H6.11l-.525-.032-1.791-.048-1.554-.065-1.505-.08-.38-.081L0 7.832l.036-.234.32-.214.455.04 1.009.069 1.513.105 1.097.064 1.626.17h.259l.036-.105-.089-.065-.068-.064-1.566-1.062-1.695-1.121-.887-.646-.48-.327-.243-.306-.104-.67.435-.48.585.04.15.04.593.456 1.267.981 1.654 1.218.242.202.097-.068.012-.049-.109-.181-.9-1.626-.96-1.655-.428-.686-.113-.411a2 2 0 0 1-.068-.484l.496-.674L4.446 0l.662.089.279.242.411.94.666 1.48 1.033 2.014.302.597.162.553.06.17h.105v-.097l.085-1.134.157-1.392.154-1.792.052-.504.25-.605.497-.327.387.186.319.456-.045.294-.19 1.23-.37 1.93-.243 1.29h.142l.161-.16.654-.868 1.097-1.372.484-.545.565-.601.363-.287h.686l.505.751-.226.775-.707.895-.585.759-.839 1.13-.524.904.048.072.125-.012 1.897-.403 1.024-.186 1.223-.21.553.258.06.263-.218.536-1.307.323-1.533.307-2.284.54-.028.02.032.04 1.029.098.44.024h1.077l2.005.15.525.346.315.424-.053.323-.807.411-3.631-.863-.872-.218h-.12v.073l.726.71 1.331 1.202 1.667 1.55.084.383-.214.302-.226-.032-1.464-1.101-.565-.497-1.28-1.077h-.084v.113l.295.432 1.557 2.34.08.718-.112.234-.404.141-.444-.08-.911-1.28-.94-1.44-.759-1.291-.093.053-.448 4.821-.21.246-.484.186-.403-.307-.214-.496.214-.98.258-1.28.21-1.016.19-1.263.112-.42-.008-.028-.092.012-.953 1.307-1.448 1.957-1.146 1.227-.274.109-.477-.247.045-.44.266-.39 1.586-2.018.956-1.25.617-.723-.004-.105h-.036l-4.212 2.736-.75.096-.324-.302.04-.496.154-.162 1.267-.871z" /> </svg></span>Claude Code</span><span class="agent main"><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" overflow="visible" > <path d="M22.282 9.821a6 6 0 0 0-.516-4.91 6.05 6.05 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a6 6 0 0 0-3.998 2.9 6.05 6.05 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.05 6.05 0 0 0 6.515 2.9A6 6 0 0 0 13.26 24a6.06 6.06 0 0 0 5.772-4.206 6 6 0 0 0 3.997-2.9 6.06 6.06 0 0 0-.747-7.073M13.26 22.43a4.48 4.48 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.8.8 0 0 0 .392-.681v-6.737l2.02 1.168a.07.07 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494M3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.77.77 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646M2.34 7.896a4.5 4.5 0 0 1 2.366-1.973V11.6a.77.77 0 0 0 .388.677l5.815 3.354-2.02 1.168a.08.08 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 7.872zm16.597 3.855-5.833-3.387L15.119 7.2a.08.08 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667m2.01-3.023-.141-.085-4.774-2.782a.78.78 0 0 0-.785 0L9.409 9.23V6.897a.07.07 0 0 1 .028-.061l4.83-2.787a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.135-2.02-1.164a.08.08 0 0 1-.038-.057V6.075a4.5 4.5 0 0 1 7.375-3.453l-.142.08L8.704 5.46a.8.8 0 0 0-.393.681zm1.097-2.365 2.602-1.5 2.607 1.5v2.999l-2.597 1.5-2.607-1.5Z" /> </svg></span>OpenAI Codex</span><span class="agent "><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.46 0.98 L23.50 1.06 L23.38 1.14 L22.67 2.22 L22.34 2.59 L22.34 2.68 L21.93 3.21 L21.88 3.38 L21.72 3.55 L21.68 3.71 L21.59 3.75 L21.55 3.92 L21.47 3.96 L21.01 4.87 L20.64 5.95 L20.47 6.86 L20.43 7.73 L20.52 8.89 L20.89 10.63 L21.01 11.63 L21.01 12.79 L20.93 13.53 L20.72 14.53 L20.31 15.69 L19.56 17.06 L19.44 17.14 L19.07 17.72 L18.82 17.93 L18.82 18.01 L17.82 18.96 L17.74 18.96 L17.45 19.25 L16.79 19.63 L16.75 19.71 L16.58 19.75 L16.54 19.83 L15.79 20.21 L15.00 20.50 L14.26 20.70 L13.26 20.87 L11.44 20.87 L9.95 20.58 L8.71 20.12 L7.30 19.34 L7.25 19.25 L8.04 18.88 L8.17 18.88 L8.66 18.59 L8.79 18.59 L9.29 18.30 L9.41 18.30 L9.82 18.05 L10.82 18.38 L11.98 18.55 L13.22 18.51 L14.22 18.30 L14.30 18.22 L14.47 18.22 L14.84 18.01 L14.96 18.01 L15.67 17.64 L16.12 17.26 L16.21 17.26 L16.37 17.06 L16.45 17.06 L17.20 16.31 L17.20 16.23 L17.37 16.10 L17.45 15.90 L17.74 15.56 L18.15 14.78 L18.49 13.82 L18.65 12.91 L18.65 11.50 L18.44 10.43 L18.07 9.51 L17.66 9.31 L17.37 9.31 L17.04 9.47 L16.95 9.60 L16.58 9.80 L16.00 10.30 L15.79 10.38 L15.21 10.88 L15.00 10.96 L14.26 11.59 L13.55 12.04 L13.47 12.17 L13.26 12.25 L12.52 12.87 L11.98 13.20 L11.56 13.57 L11.36 13.66 L10.61 14.28 L10.40 14.36 L9.82 14.86 L9.74 14.86 L9.70 14.94 L9.62 14.90 L23.46 1.02ZM11.65 3.46 L12.97 3.46 L14.63 3.75 L15.92 4.21 L16.66 4.58 L17.37 5.08 L14.80 6.28 L14.09 6.03 L13.06 5.83 L11.65 5.83 L10.61 6.03 L9.58 6.41 L8.83 6.82 L8.33 7.23 L8.25 7.23 L7.67 7.77 L7.67 7.86 L7.59 7.86 L7.59 7.94 L7.34 8.15 L7.34 8.23 L6.84 8.85 L6.30 9.93 L5.93 11.30 L5.89 12.87 L6.05 13.82 L6.34 14.65 L6.92 15.69 L7.71 16.60 L6.96 17.30 L6.88 17.30 L6.59 17.64 L6.51 17.64 L6.18 18.01 L6.09 18.01 L5.80 18.34 L5.72 18.34 L5.39 18.71 L5.31 18.71 L5.02 19.05 L4.93 19.05 L4.64 19.38 L4.56 19.38 L4.23 19.75 L4.15 19.75 L3.86 20.08 L3.77 20.08 L3.44 20.45 L3.36 20.45 L3.07 20.79 L2.99 20.79 L2.65 21.16 L2.57 21.16 L2.28 21.49 L2.20 21.49 L1.87 21.86 L1.78 21.86 L1.45 22.24 L1.37 22.24 L1.12 22.53 L1.04 22.53 L0.71 22.90 L0.50 23.02 L0.50 22.94 L0.83 22.61 L0.83 22.53 L2.36 20.95 L2.36 20.87 L2.82 20.45 L2.82 20.37 L3.44 19.71 L3.44 19.63 L3.57 19.54 L3.57 19.46 L3.98 18.92 L4.44 17.84 L4.56 17.01 L4.52 16.35 L4.31 15.61 L3.94 14.69 L3.73 13.86 L3.61 12.83 L3.61 11.50 L3.73 10.55 L4.02 9.43 L4.44 8.52 L4.44 8.39 L4.52 8.35 L4.52 8.23 L4.69 8.02 L4.81 7.69 L5.31 7.03 L5.31 6.94 L5.43 6.86 L5.43 6.78 L5.93 6.28 L5.93 6.20 L6.01 6.20 L6.01 6.12 L6.22 5.91 L6.30 5.91 L6.30 5.83 L6.38 5.83 L7.09 5.16 L7.17 5.16 L7.71 4.75 L7.88 4.71 L8.04 4.54 L9.70 3.84 L10.90 3.55 L11.65 3.50Z" /> </svg></span>Grok CLI</span><span class="agent "><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M11.503.131 1.891 5.678a.84.84 0 0 0-.42.726v11.188c0 .3.162.575.42.724l9.609 5.55a1 1 0 0 0 .998 0l9.61-5.55a.84.84 0 0 0 .42-.724V6.404a.84.84 0 0 0-.42-.726L12.497.131a1.01 1.01 0 0 0-.996 0M2.657 6.338h18.55c.263 0 .43.287.297.515L12.23 22.918c-.062.107-.229.064-.229-.06V12.335a.59.59 0 0 0-.295-.51l-9.11-5.257c-.109-.063-.064-.23.061-.23" /> </svg></span>Cursor Agent</span><span class="agent "><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M11.68 1.86 L12.82 1.93 L14.04 2.43 L15.19 3.51 L16.05 4.87 L17.12 7.59 L18.27 11.82 L19.63 15.98 L20.92 18.63 L22.86 20.99 L23.00 21.64 L22.71 22.00 L22.36 22.14 L21.42 22.00 L20.06 21.07 L18.77 19.78 L18.06 18.84 L16.05 15.48 L15.12 14.19 L13.90 13.18 L13.18 12.90 L12.32 12.75 L10.82 12.90 L9.89 13.33 L9.31 13.76 L7.95 15.48 L5.94 18.84 L5.23 19.78 L3.87 21.14 L2.43 22.07 L1.43 22.14 L1.07 21.93 L1.00 21.28 L1.14 20.99 L2.65 19.27 L4.08 16.69 L5.08 13.97 L7.16 6.80 L8.24 4.37 L8.88 3.44 L9.96 2.43 L10.89 2.00 L11.61 1.93Z" /> </svg></span>Antigravity CLI</span></div>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <div class="wrap">
-      <div class="kicker">Pricing</div>
-      <h2>Try it for a week. <span>Pay once.</span></h2>
-      <p class="sub">The trial is the full product. If you keep it, it's one payment, not a subscription.</p>
-      <div class="plans">
-        <div class="plan">
-          <div class="name">Trial</div>
-          <div class="price">$0 <small>7 days</small></div>
-          <p class="note">No card. One trial per email address.</p>
-          <ul>
-            <li>Everything in Hivelane</li>
-            <li>Key by email, works on 2 machines</li>
-            <li>When it ends, Codex and Claude Code keep working as before</li>
-          </ul>
-          <form class="trial-form" id="trial" novalidate>
-            <div class="row">
-              <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-label="Email for the trial key" />
-              <button class="btn btn-main" type="submit" data-umami-event="hl-trial-submit">Email me a key</button>
-            </div>
-            <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
-            <p class="trial-msg" id="trial-msg" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-        <div class="plan pro">
-          <div class="name">Founders Edition</div>
-          <div class="price">$29 <small>one-time</small></div>
-          <p class="note">For the first 100 buyers, then $49. No subscription.</p>
-          <ul>
-            <li>Routing and dispatch across your agents</li>
-            <li>Handoff when a seat runs low</li>
-            <li>Shared memory, synced across your machines</li>
-            <li>Send jobs from your server to your laptop agents</li>
-            <li>Worktrees, file locks, review gate and PRs</li>
-            <li>One key, 2 machines</li>
-            <li>Works 7 days offline</li>
-          </ul>
-          <a class="btn btn-main" href="https://checkout.dodopayments.com/buy/pdt_0NpfG9OmdMiqF8zNi2tlZ?quantity=1" rel="noopener" data-umami-event="hl-buy">Get Founders Edition for $29</a>
-          <p class="buynote">Checkout by Dodo Payments. Your license key arrives by email. <a href="refund/">14-day refund</a>.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="install" class="after">
-    <div class="wrap narrow">
-      <div class="kicker">Install</div>
-      <h2>One line to install.</h2>
-      <p class="sub">64-bit Windows, Linux (x64, glibc 2.35+, e.g. Ubuntu 22.04 or newer) or a Mac with Apple silicon (M1 or newer). Nothing else to install. Use the key from your trial or purchase email.</p>
-      <h3>Windows (PowerShell)</h3>
-      <div class="install"><code><span class="prompt">&gt;</span><span id="hl-win">irm https://yuvaanlabs.com/hivelane/install.ps1 | iex</span></code><button class="copy-cmd" type="button" data-copy="hl-win">Copy</button></div>
-      <h3>macOS and Linux</h3>
-      <div class="install"><code><span class="prompt">$</span><span id="hl-unix">curl -fsSL https://yuvaanlabs.com/hivelane/install.sh | sh</span></code><button class="copy-cmd" type="button" data-copy="hl-unix">Copy</button></div>
-      <h3>Then, in a new terminal</h3>
-      <div class="install"><code><span class="prompt">$</span>hivelane activate <span class="c">&lt;your key&gt;</span>
-<br><span class="prompt">$</span>hivelane doctor</code></div>
-      <p>The installer checks the download, connects Hivelane to the agent CLIs it finds and adds it to your PATH. Restart your agent sessions so they load Hivelane. <code>hivelane doctor</code> checks that everything is connected. Run the same line again to update; your data and license are kept.</p>
-      <h3>One extra step for Codex</h3>
-      <p>Codex only runs hooks you have trusted. Start <code>codex</code>, run <code>/hooks</code> and trust the Hivelane hooks. Without this, Codex sessions don't get the usage warning.</p>
-      <h3>Moving to another computer</h3>
-      <p>Run <code>hivelane deactivate</code> on the old one to free its slot, then <code>hivelane activate</code> on the new one.</p>
-      <h3>Help</h3>
-      <p>Write to <a href="mailto:support@yuvaanlabs.com">support@yuvaanlabs.com</a>. I read every mail.</p>
-    </div>
-  </section>
-
-  <section>
-    <div class="wrap narrow">
-      <div class="kicker">FAQ</div>
-      <h2>Questions</h2>
-      <div class="faq">
-        <details>
-          <summary>What is Hivelane?</summary>
-          <p>Hivelane is air traffic control for your coding agents. Your main agent stays in charge while Hivelane routes each task to the agent that fits it, runs workers in their own git worktrees, hands work on when a seat runs low, and keeps one shared memory. Built around Claude Code and Codex. Local-first. Windows, Linux and macOS (Apple silicon). 7-day trial, no card.</p>
-        </details>
-        <details>
-          <summary>Which coding agents does it work with?</summary>
-          <p>Claude Code, OpenAI Codex, Cursor Agent, Antigravity CLI and Grok CLI. <code>hivelane setup</code> finds the ones already on your machine and connects them, and routing is built around Claude Code and Codex. Each worker runs in its own git worktree with file locks, so two agents don't edit the same files.</p>
-        </details>
-        <details>
-          <summary>Do I need an API key?</summary>
-          <p>No. Hivelane runs each task through the agent CLIs already installed and signed in on your machine, so it doesn't ask for a model API key. The only key you enter is Hivelane's own: the free 7-day trial key or the one you buy.</p>
-        </details>
-        <details>
-          <summary>Is Hivelane a replacement for Claude Code or Codex?</summary>
-          <p>No. Hivelane is not another coding agent: you keep talking to the CLI you like, and Hivelane sits on top of it, routing pieces of the job to the other agents on your machine. <code>hivelane setup</code> connects the CLIs already installed, and if you stop using Hivelane, Claude Code and Codex keep running exactly as they did.</p>
-        </details>
-        <details>
-          <summary>How is this different from running two agent terminals myself?</summary>
-          <p>You keep one conversation. Your main agent stays in charge and Hivelane does the routing, so you don't copy context between terminals: the next agent starts from the goal, the diff and the last checkpoint, and every agent reads the same memory. You still approve what lands, and Hivelane never merges on its own.</p>
-        </details>
-        <details>
-          <summary>Does Hivelane send my code or prompts anywhere?</summary>
-          <p>No. Hivelane is local-first. Routing, memory and checkpoints stay on your machine; if you turn on server sync, facts go to your own server over SSH. Usage is read from the sign-in your agent CLIs already keep, the same way the CLI reads it. The only thing Hivelane itself sends is the license check to Dodo Payments, at most once a day: your key and your computer's name. Handoff data has access tokens and credentials stripped out.</p>
-        </details>
-        <details>
-          <summary>What happens when the trial ends?</summary>
-          <p>The Hivelane tools, dispatch and <code>hivelane resume</code> stop with a message, and the session hooks go quiet. Codex and Claude Code keep running exactly as they did without Hivelane. You get a reminder mail a day before.</p>
-        </details>
-        <details>
-          <summary>Does it pick the next agent for me?</summary>
-          <p>In a live Claude Code or Codex session, no: it shows the agents that can take over and how much each has left, and you choose. Background jobs started with <code>--on-limit handoff</code> move to the next agent on their own. The seat that ran low is never picked.</p>
-        </details>
-        <details>
-          <summary>Do I need a local model?</summary>
-          <p>Only for two memory features: searching past decisions by meaning and merging similar facts. Those use a model you run yourself, such as Ollama, so nothing leaves your machine. Everything else works without one.</p>
-        </details>
-        <details>
-          <summary>Is it a subscription?</summary>
-          <p>No. Founders Edition is one payment: $29 for the first 100 buyers, then $49. One key works on 2 machines.</p>
-        </details>
-        <details>
-          <summary>What if I'm offline?</summary>
-          <p>Hivelane keeps working for 7 days without a connection. The license is checked at most once a day.</p>
-        </details>
-        <details>
-          <summary>Does it work on Mac and Linux?</summary>
-          <p>Yes. Windows, Linux and Macs with Apple silicon (M1 or newer) each have a one-line installer, built and tested on every release.</p>
-        </details>
-        <details>
-          <summary>Will it merge code on its own?</summary>
-          <p>No. If you turn on pull requests for finished tasks, Hivelane opens the PR and stops there. It won't publish when checks fail or when the diff looks like it contains a secret.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
+<header class="hero">
   <div class="wrap">
-    <footer>
-      <span>Built by <a href="https://adityarya.dev/">Aditya Arya</a>, who runs these agents every day. Made by <a href="https://yuvaanlabs.com/">Yuvaan Labs</a>.</span>
-      <span><a href="codex-to-claude-code/">Codex to Claude Code guide</a> · <a href="privacy/">Privacy</a> · <a href="terms/">Terms</a> · <a href="refund/">Refunds</a> · <a href="https://x.com/adityarya_ai" target="_blank" rel="noopener">@adityarya_ai</a> · <a href="mailto:support@yuvaanlabs.com">support@yuvaanlabs.com</a></span>
-    </footer>
+    <nav aria-label="Main">
+      <a class="logo" href="#top" aria-label="Hivelane"><svg class="bee" viewBox="14 20 820 520" aria-hidden="true"><g stroke-linejoin="round" stroke-width="22" fill="currentColor" stroke="currentColor"><path d="M60 70 L160 70 Q236 82 274 148 Q284 168 264 200 L228 248 Q212 268 192 254 L50 132 Q30 112 32 90 Q34 70 60 70 Z"/><path d="M788 70 L688 70 Q612 82 574 148 Q564 168 584 200 L620 248 Q636 268 656 254 L798 132 Q818 112 816 90 Q814 70 788 70 Z"/><path d="M424 34 L496 75.6 L496 126.4 L424 168 L352 126.4 L352 75.6 Z"/><path class="band" d="M322 186 L424 220 L526 186 L526 226 L424 276 L322 226 Z"/><path d="M286 276 L424 334 L562 276 L562 320 L424 400 L286 320 Z"/><path d="M300 402 L424 458 L548 402 L548 444 L424 516 L300 444 Z"/></g></svg>Hivelane</a>
+      <div class="links"><a class="wide" href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#install">Install</a><a class="wide" href="download/">Download</a><a href="./zh/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    </nav>
+    <div class="hero-grid" id="top">
+      <h1>Make your coding agents work as one team.</h1>
+      <div>
+        <p class="lede">Claude Code, Codex and the others plan together, review each other's code and take over when one hits its limit. You give the task and decide what lands.</p>
+        <div class="cta"><a class="btn" href="#pricing" data-umami-event="hl-hero-trial">Start the 7-day trial</a><a class="text-link" href="#how" data-umami-event="hl-hero-how">See one task, start to finish</a></div>
+        <p class="terms">No card needed. $29 once if you keep it.</p>
+      </div>
+    </div>
   </div>
+</header>
+<main>
+  <div class="wrap stage">
+    <picture class="shot "><source media="(max-width:640px)" srcset="shots/control-room-phone.webp" width="860" height="1520"><img src="shots/control-room.webp" width="2320" height="1580" alt="Hivelane's control room: three jobs running, one waiting for you, and how much each agent has left before its limit" fetchpriority=high decoding="async"></picture>
+    <p class="note">The control room, version 1.4. Every screen on this page is the real app with an example project.</p>
+    <ul class="agents"><li class="lead">Works with</li><li><span class="ai" style=color:#c15f3c><svg width="20" height="20" aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"> <path d="m3.127 10.604 3.135-1.76.053-.153-.053-.085H6.11l-.525-.032-1.791-.048-1.554-.065-1.505-.08-.38-.081L0 7.832l.036-.234.32-.214.455.04 1.009.069 1.513.105 1.097.064 1.626.17h.259l.036-.105-.089-.065-.068-.064-1.566-1.062-1.695-1.121-.887-.646-.48-.327-.243-.306-.104-.67.435-.48.585.04.15.04.593.456 1.267.981 1.654 1.218.242.202.097-.068.012-.049-.109-.181-.9-1.626-.96-1.655-.428-.686-.113-.411a2 2 0 0 1-.068-.484l.496-.674L4.446 0l.662.089.279.242.411.94.666 1.48 1.033 2.014.302.597.162.553.06.17h.105v-.097l.085-1.134.157-1.392.154-1.792.052-.504.25-.605.497-.327.387.186.319.456-.045.294-.19 1.23-.37 1.93-.243 1.29h.142l.161-.16.654-.868 1.097-1.372.484-.545.565-.601.363-.287h.686l.505.751-.226.775-.707.895-.585.759-.839 1.13-.524.904.048.072.125-.012 1.897-.403 1.024-.186 1.223-.21.553.258.06.263-.218.536-1.307.323-1.533.307-2.284.54-.028.02.032.04 1.029.098.44.024h1.077l2.005.15.525.346.315.424-.053.323-.807.411-3.631-.863-.872-.218h-.12v.073l.726.71 1.331 1.202 1.667 1.55.084.383-.214.302-.226-.032-1.464-1.101-.565-.497-1.28-1.077h-.084v.113l.295.432 1.557 2.34.08.718-.112.234-.404.141-.444-.08-.911-1.28-.94-1.44-.759-1.291-.093.053-.448 4.821-.21.246-.484.186-.403-.307-.214-.496.214-.98.258-1.28.21-1.016.19-1.263.112-.42-.008-.028-.092.012-.953 1.307-1.448 1.957-1.146 1.227-.274.109-.477-.247.045-.44.266-.39 1.586-2.018.956-1.25.617-.723-.004-.105h-.036l-4.212 2.736-.75.096-.324-.302.04-.496.154-.162 1.267-.871z" /> </svg></span>Claude Code</li><li><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" overflow="visible" > <path d="M22.282 9.821a6 6 0 0 0-.516-4.91 6.05 6.05 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a6 6 0 0 0-3.998 2.9 6.05 6.05 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.05 6.05 0 0 0 6.515 2.9A6 6 0 0 0 13.26 24a6.06 6.06 0 0 0 5.772-4.206 6 6 0 0 0 3.997-2.9 6.06 6.06 0 0 0-.747-7.073M13.26 22.43a4.48 4.48 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.8.8 0 0 0 .392-.681v-6.737l2.02 1.168a.07.07 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494M3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.77.77 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646M2.34 7.896a4.5 4.5 0 0 1 2.366-1.973V11.6a.77.77 0 0 0 .388.677l5.815 3.354-2.02 1.168a.08.08 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 7.872zm16.597 3.855-5.833-3.387L15.119 7.2a.08.08 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667m2.01-3.023-.141-.085-4.774-2.782a.78.78 0 0 0-.785 0L9.409 9.23V6.897a.07.07 0 0 1 .028-.061l4.83-2.787a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.135-2.02-1.164a.08.08 0 0 1-.038-.057V6.075a4.5 4.5 0 0 1 7.375-3.453l-.142.08L8.704 5.46a.8.8 0 0 0-.393.681zm1.097-2.365 2.602-1.5 2.607 1.5v2.999l-2.597 1.5-2.607-1.5Z" /> </svg></span>OpenAI Codex</li><li><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="96 64 320 384" fill="currentColor"><path fill-opacity=".35" d="M320 224V352H192V224H320Z"/><path fill-rule="evenodd" clip-rule="evenodd" d="M384 416H128V96H384V416ZM320 160H192V352H320V160Z"/></svg></span>OpenCode</li><li><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.46 0.98 L23.50 1.06 L23.38 1.14 L22.67 2.22 L22.34 2.59 L22.34 2.68 L21.93 3.21 L21.88 3.38 L21.72 3.55 L21.68 3.71 L21.59 3.75 L21.55 3.92 L21.47 3.96 L21.01 4.87 L20.64 5.95 L20.47 6.86 L20.43 7.73 L20.52 8.89 L20.89 10.63 L21.01 11.63 L21.01 12.79 L20.93 13.53 L20.72 14.53 L20.31 15.69 L19.56 17.06 L19.44 17.14 L19.07 17.72 L18.82 17.93 L18.82 18.01 L17.82 18.96 L17.74 18.96 L17.45 19.25 L16.79 19.63 L16.75 19.71 L16.58 19.75 L16.54 19.83 L15.79 20.21 L15.00 20.50 L14.26 20.70 L13.26 20.87 L11.44 20.87 L9.95 20.58 L8.71 20.12 L7.30 19.34 L7.25 19.25 L8.04 18.88 L8.17 18.88 L8.66 18.59 L8.79 18.59 L9.29 18.30 L9.41 18.30 L9.82 18.05 L10.82 18.38 L11.98 18.55 L13.22 18.51 L14.22 18.30 L14.30 18.22 L14.47 18.22 L14.84 18.01 L14.96 18.01 L15.67 17.64 L16.12 17.26 L16.21 17.26 L16.37 17.06 L16.45 17.06 L17.20 16.31 L17.20 16.23 L17.37 16.10 L17.45 15.90 L17.74 15.56 L18.15 14.78 L18.49 13.82 L18.65 12.91 L18.65 11.50 L18.44 10.43 L18.07 9.51 L17.66 9.31 L17.37 9.31 L17.04 9.47 L16.95 9.60 L16.58 9.80 L16.00 10.30 L15.79 10.38 L15.21 10.88 L15.00 10.96 L14.26 11.59 L13.55 12.04 L13.47 12.17 L13.26 12.25 L12.52 12.87 L11.98 13.20 L11.56 13.57 L11.36 13.66 L10.61 14.28 L10.40 14.36 L9.82 14.86 L9.74 14.86 L9.70 14.94 L9.62 14.90 L23.46 1.02ZM11.65 3.46 L12.97 3.46 L14.63 3.75 L15.92 4.21 L16.66 4.58 L17.37 5.08 L14.80 6.28 L14.09 6.03 L13.06 5.83 L11.65 5.83 L10.61 6.03 L9.58 6.41 L8.83 6.82 L8.33 7.23 L8.25 7.23 L7.67 7.77 L7.67 7.86 L7.59 7.86 L7.59 7.94 L7.34 8.15 L7.34 8.23 L6.84 8.85 L6.30 9.93 L5.93 11.30 L5.89 12.87 L6.05 13.82 L6.34 14.65 L6.92 15.69 L7.71 16.60 L6.96 17.30 L6.88 17.30 L6.59 17.64 L6.51 17.64 L6.18 18.01 L6.09 18.01 L5.80 18.34 L5.72 18.34 L5.39 18.71 L5.31 18.71 L5.02 19.05 L4.93 19.05 L4.64 19.38 L4.56 19.38 L4.23 19.75 L4.15 19.75 L3.86 20.08 L3.77 20.08 L3.44 20.45 L3.36 20.45 L3.07 20.79 L2.99 20.79 L2.65 21.16 L2.57 21.16 L2.28 21.49 L2.20 21.49 L1.87 21.86 L1.78 21.86 L1.45 22.24 L1.37 22.24 L1.12 22.53 L1.04 22.53 L0.71 22.90 L0.50 23.02 L0.50 22.94 L0.83 22.61 L0.83 22.53 L2.36 20.95 L2.36 20.87 L2.82 20.45 L2.82 20.37 L3.44 19.71 L3.44 19.63 L3.57 19.54 L3.57 19.46 L3.98 18.92 L4.44 17.84 L4.56 17.01 L4.52 16.35 L4.31 15.61 L3.94 14.69 L3.73 13.86 L3.61 12.83 L3.61 11.50 L3.73 10.55 L4.02 9.43 L4.44 8.52 L4.44 8.39 L4.52 8.35 L4.52 8.23 L4.69 8.02 L4.81 7.69 L5.31 7.03 L5.31 6.94 L5.43 6.86 L5.43 6.78 L5.93 6.28 L5.93 6.20 L6.01 6.20 L6.01 6.12 L6.22 5.91 L6.30 5.91 L6.30 5.83 L6.38 5.83 L7.09 5.16 L7.17 5.16 L7.71 4.75 L7.88 4.71 L8.04 4.54 L9.70 3.84 L10.90 3.55 L11.65 3.50Z" /> </svg></span>Grok CLI</li><li><span class="ai"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M11.68 1.86 L12.82 1.93 L14.04 2.43 L15.19 3.51 L16.05 4.87 L17.12 7.59 L18.27 11.82 L19.63 15.98 L20.92 18.63 L22.86 20.99 L23.00 21.64 L22.71 22.00 L22.36 22.14 L21.42 22.00 L20.06 21.07 L18.77 19.78 L18.06 18.84 L16.05 15.48 L15.12 14.19 L13.90 13.18 L13.18 12.90 L12.32 12.75 L10.82 12.90 L9.89 13.33 L9.31 13.76 L7.95 15.48 L5.94 18.84 L5.23 19.78 L3.87 21.14 L2.43 22.07 L1.43 22.14 L1.07 21.93 L1.00 21.28 L1.14 20.99 L2.65 19.27 L4.08 16.69 L5.08 13.97 L7.16 6.80 L8.24 4.37 L8.88 3.44 L9.96 2.43 L10.89 2.00 L11.61 1.93Z" /> </svg></span>Antigravity CLI</li></ul>
+  </div>
+
+  <section id="how"><div class="wrap">
+    <h2>One task, start to finish.</h2>
+    <p class="sub">A payment webhook sometimes charges a customer twice. Here is how the team gets it fixed.</p>
+    <ol class="lane">
+      <li><div class="say"><div><h3>Say what you need</h3><p>Type the task, or press Speak and say it in one of twelve languages. Your voice is turned into text on your own computer.</p><p>Hivelane picks the agent that fits, or you pick one yourself.</p></div></div><div class="see"><picture class="shot "><source media="(max-width:640px)" srcset="shots/speak-phone.webp" width="832" height="1240"><img src="shots/speak.webp" width="1352" height="1200" alt="New job form with the task typed in, a Speak button, and Change code, with review selected" loading=lazy decoding="async"></picture></div></li>
+      <li><div class="say"><div><h3>Let them argue before anyone writes code</h3><p>Each agent reads your code and answers alone. Then they pick holes in each other's plans. You watch it as a group chat and can step in, like here: no new services.</p><p>One of them writes the final plan.</p></div></div><div class="see"><picture class="shot "><source media="(max-width:640px)" srcset="shots/discuss-phone.webp" width="840" height="1262"><img src="shots/discuss.webp" width="1360" height="1970" alt="Group chat: Codex, Claude Code and Antigravity each propose a plan, the human says no new services, and all three choose plan A" loading=lazy decoding="async"></picture></div></li>
+      <li><div class="say"><div><h3>One writes, another reviews</h3><p>Your tests run, a different agent reads the change, and what it finds goes straight back to the writer. You don't carry messages between terminals.</p><p>An approval never overrides a failing test.</p></div></div><div class="see"><picture class="shot "><source media="(max-width:640px)" srcset="shots/review-phone.webp" width="832" height="976"><img src="shots/review.webp" width="1352" height="816" alt="Job page: npm test passed, Codex wrote, Claude Code asked for changes in round one and approved in round two" loading=lazy decoding="async"></picture></div></li>
+      <li><div class="say"><div><h3>Bring it in with one button</h3><p>The change waits on its own branch. One press puts it into your project, uncommitted, like your own edits. Another press takes it out again.</p></div></div><div class="see stack"><picture class="shot "><source media="(max-width:640px)" srcset="shots/bring-phone.webp" width="832" height="392"><img src="shots/bring.webp" width="1352" height="352" alt="Ready to bring in: the button Bring into my project" loading=lazy decoding="async"></picture><picture class="shot "><source media="(max-width:640px)" srcset="shots/changes-phone.webp" width="832" height="940"><img src="shots/changes.webp" width="1352" height="940" alt="The change: each payment event is stored by its id before charging" loading=lazy decoding="async"></picture></div></li>
+    </ol>
+  </div></section>
+
+  <section><div class="wrap">
+    <h2>You choose who does what.</h2>
+    <p class="sub">Who leads, who codes, who reviews and who stands in, each with its own model and effort. Set one default team, and a different one for any project.</p>
+    <picture class="shot team-shot"><source media="(max-width:640px)" srcset="shots/team-phone.webp" width="832" height="2026"><img src="shots/team.webp" width="1760" height="914" alt="Team page: Claude Code leads and reviews, Codex writes code, OpenCode is the backup" loading=lazy decoding="async"></picture>
+  </div></section>
+
+  <section><div class="wrap pair">
+    <div><h2>One hits its limit. The work goes on.</h2>
+      <p class="sub">Hivelane shows how much each agent has left. In a live Claude Code or Codex session you get a warning and choose who takes over. Background jobs can move to the next agent on their own.</p>
+      <p class="sub">The next one starts from the goal, the changes so far and the last checkpoint.</p></div>
+    <picture class="shot "><source media="(max-width:640px)" srcset="shots/limits-phone.webp" width="832" height="1118"><img src="shots/limits.webp" width="1352" height="1118" alt="Agents with their remaining usage: Claude Code is down to 9 percent, Codex has 71 percent free" loading=lazy decoding="async"></picture>
+  </div></section>
+
+  <section><div class="wrap pair flip">
+    <div><h2>Explain your project once.</h2>
+      <p class="sub">One memory for every agent and every session. What Codex learned today, Claude Code knows tomorrow, including why you decided it.</p>
+      <p class="sub">Write your rules once too. Every agent gets them with every job. It all lives in a database on your machine, and you can delete any fact.</p></div>
+    <div class="stack"><picture class="shot "><source media="(max-width:640px)" srcset="shots/memory-phone.webp" width="832" height="544"><img src="shots/memory.webp" width="1352" height="472" alt="Project memory: three facts the agents saved, each with a Forget button" loading=lazy decoding="async"></picture><picture class="shot "><source media="(max-width:640px)" srcset="shots/rules-phone.webp" width="832" height="640"><img src="shots/rules.webp" width="1352" height="640" alt="Project rules: no new services without asking me, do not touch the migrations folder, every fix comes with a test" loading=lazy decoding="async"></picture></div>
+  </div></section>
+
+  <div class="night"><div class="wrap">
+    <h2>Every project in one place.</h2>
+    <p class="sub">Run <code>hivelane dashboard</code> and the control room opens in your browser. The page is served on your machine only, light or dark like the rest of your system.</p>
+    <dl><div><dt>Jobs</dt><dd>Start, stop and run again. See the result, the checks and the change.</dd></div><div><dt>Chats</dt><dd>All discussions between your agents, and the ones waiting for you.</dd></div><div><dt>Tokens</dt><dd>What each job used, and each agent per project.</dd></div><div><dt>Team and rules</dt><dd>A default for everything, and your own for each project.</dd></div></dl>
+    <picture class="shot "><source media="(max-width:640px)" srcset="shots/project-dark-phone.webp" width="860" height="1800"><img src="shots/project-dark.webp" width="2320" height="1800" alt="A project page in dark mode with a new job form and the project's jobs" loading=lazy decoding="async"></picture>
+  </div></div>
+
+  <section><div class="wrap">
+    <h2>Rather stay in the terminal?</h2>
+    <p class="sub">It works there too. Or ask for it in plain words from Claude Code or Codex.</p>
+    <dl class="cmds">
+      <div><dt>Open the lead of this project</dt><dd><code>hivelane start</code></dd></div>
+      <div><dt>Give a job to the agent that fits</dt><dd><code>hivelane-dispatch run auto "add tests for the refund flow" --write --worktree</code></dd></div>
+      <div><dt>Let agents discuss a question</dt><dd><code>hivelane-dispatch discuss "sqlite or postgres for the queue?" --chat</code></dd></div>
+      <div><dt>Write, test and review</dt><dd><code>hivelane-dispatch loop "fix the date parser" --check "npm test"</code></dd></div>
+      <div><dt>Carry on where an agent stopped</dt><dd><code>hivelane resume</code></dd></div>
+    </dl>
+    <div class="also">
+      <p><b>Out of each other's way.</b> A code change from the control room runs in its own git worktree, and Hivelane flags it when two agents head for the same files.</p>
+      <p><b>Laptop and server together.</b> Queue a job on your server and let your laptop's agents do it. Memory syncs over your own SSH connection.</p>
+      <p><b>Pull requests, if you want them.</b> Finished work can be opened as a PR. Not when checks fail, and not when the diff looks like it holds a secret.</p>
+      <p><b>It asks instead of guessing.</b> When a task needs your call, the agent records the options and waits, even across a restart.</p>
+    </div>
+  </div></section>
+
+  <section id="pricing"><div class="wrap">
+    <h2>Try it for a week. Pay once.</h2>
+    <div class="plans">
+      <div class="plan"><div class="name">Trial</div><div class="price">$0 <small>for 7 days</small></div><p>The full product. No card.</p>
+        <ul><li>Everything in Hivelane</li><li>Your key comes by email and works on 2 machines</li><li>When it ends, your agents keep working as before</li></ul>
+        <form class="trial-form" id="trial" novalidate><label class="f" for="trial-email">Where should we send the key?</label>
+          <div class="row"><input id="trial-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required /><button class="btn" type="submit" data-umami-event="hl-trial-submit">Email me a key</button></div>
+          <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label><p class="trial-msg" id="trial-msg" role="status" aria-live="polite"></p></form></div>
+      <div class="plan pro"><div class="name">Founders Edition</div><div class="price">$29 <small>once</small></div><p>For the first 100 buyers, then $49. No subscription.</p>
+        <ul><li>Control room, with voice</li><li>Discussions and the review loop</li><li>Your own team for every project</li><li>Handoff at usage limits</li><li>Shared memory, synced across your machines</li><li>One key for 2 machines</li></ul>
+        <a class="btn" href="https://checkout.dodopayments.com/buy/pdt_0NpfG9OmdMiqF8zNi2tlZ?quantity=1" rel="noopener" data-umami-event="hl-buy">Get it for $29</a>
+        <p class="buynote">Checkout by Dodo Payments. Your key arrives by email. <a href="refund/">14-day refund</a>.</p></div>
+    </div>
+  </div></section>
+
+  <section id="install"><div class="wrap two">
+    <div><h2>One line to install.</h2><p class="sub">64-bit Windows, Linux (glibc 2.35 or newer, such as Ubuntu 22.04) or a Mac with Apple silicon. Nothing else to install.</p><p class="sub"><a class="text-link" href="download/">Direct downloads</a></p></div>
+    <div>
+      <div class="install-row"><b>Windows (PowerShell)</b><div class="cmd"><code><span class="prompt">&gt;</span><span id="hl-win">irm https://yuvaanlabs.com/hivelane/install.ps1 | iex</span></code><button class="copy-cmd" type="button" data-copy="hl-win" aria-label="Copy the Windows command">Copy</button></div></div>
+      <div class="install-row"><b>macOS and Linux</b><div class="cmd"><code><span class="prompt">$</span><span id="hl-unix">curl -fsSL https://yuvaanlabs.com/hivelane/install.sh | sh</span></code><button class="copy-cmd" type="button" data-copy="hl-unix" aria-label="Copy the macOS and Linux command">Copy</button></div></div>
+      <div class="install-row"><b>Then, in a new terminal</b><div class="cmd"><code><span class="prompt">$</span>hivelane activate <span class="c">&lt;your key&gt;</span><br><span class="prompt">$</span>hivelane dashboard</code></div></div>
+      <div class="after"><p>The installer connects Hivelane to the agents it finds. Restart your agent sessions once so they load it. Run the same line again to update.</p>
+        <p><b>Using Codex?</b> It only runs hooks you have trusted. Start <code>codex</code>, run <code>/hooks</code> and trust the Hivelane hooks. Otherwise Codex sessions don't get the limit warning.</p>
+        <p><b>Stuck?</b> Run <code>hivelane doctor</code>, or write to <a href="mailto:support@yuvaanlabs.com">support@yuvaanlabs.com</a>. I read every mail.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap two"><h2>Questions</h2><div><details><summary>What is Hivelane?</summary><p>Hivelane makes your coding agents work as one team. Your main agent stays in charge while Hivelane routes each task to the agent that fits it, lets agents discuss a plan and review each other's code, hands work on when one reaches its limit, and keeps one shared memory. It runs on your own machine: Windows, Linux and macOS (Apple silicon).</p></details>
+<details><summary>Which coding agents does it work with?</summary><p>Claude Code, OpenAI Codex, OpenCode, Grok CLI and Antigravity CLI. <code>hivelane setup</code> finds the ones already on your machine and connects them. A code change you start from the control room runs on its own branch in its own git worktree, so two agents don't edit the same files.</p></details>
+<details><summary>Do I need an API key?</summary><p>No. Hivelane runs each task through the agent CLIs already installed and signed in on your machine, so it doesn't ask for a model API key. The only key you enter is Hivelane's own: the free 7-day trial key or the one you buy.</p></details>
+<details><summary>Is it a replacement for Claude Code or Codex?</summary><p>No. Hivelane is not another coding agent: you keep talking to the CLI you like, and Hivelane sits on top of it. If you stop using Hivelane, Claude Code and Codex keep running exactly as they did.</p></details>
+<details><summary>How is this different from running two agent terminals myself?</summary><p>You don't copy context between them. The next agent starts from the goal, the diff and the last checkpoint, every agent reads the same memory, and reviews go back to the writer without you in the middle.</p></details>
+<details><summary>Does Hivelane send my code, prompts or voice anywhere?</summary><p>No. Jobs, memory and checkpoints stay on your machine, and speech is turned into text in the browser on your computer. If you turn on server sync, facts go to your own server over SSH. Your agents talk to their own providers, as they do without Hivelane. Hivelane itself makes the license check with Dodo Payments, at most once a day, with your key and your computer's name, and once a day it looks up the newest version on yuvaanlabs.com.</p></details>
+<details><summary>Will it merge code on its own?</summary><p>No. A change waits on its own branch until you bring it into your project, and then it is there uncommitted, like your own edits. If you turn on pull requests for finished tasks, Hivelane opens the PR and stops there.</p></details>
+<details><summary>Does it pick the next agent for me at a limit?</summary><p>In a live Claude Code or Codex session, no: it shows the agents that can take over and how much each has left, and you choose. Background jobs started with <code>--on-limit handoff</code> move to the next agent on their own.</p></details>
+<details><summary>Do I need a local model?</summary><p>Only for two memory features: searching past decisions by meaning and merging similar facts. Those use a model you run yourself, such as Ollama. Everything else works without one.</p></details>
+<details><summary>What happens when the trial ends?</summary><p>Hivelane's own tools stop with a message. Codex and Claude Code keep running exactly as they did without it. You get a reminder mail a day before.</p></details>
+<details><summary>Is it a subscription?</summary><p>No. Founders Edition is one payment: $29 for the first 100 buyers, then $49. One key works on 2 machines, and it keeps working for 7 days without a connection.</p></details></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="foot-row"><h2>Put your agents on one team.</h2><a class="btn" href="#pricing" data-umami-event="hl-foot-trial">Start the 7-day trial</a></div>
+  <div class="foot-small"><span>Built by <a href="https://adityarya.dev/">Aditya Arya</a> at <a href="https://yuvaanlabs.com/">Yuvaan Labs</a></span><a href="codex-to-claude-code/">Codex to Claude Code guide</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="refund/">Refunds</a><a href="https://x.com/adityarya_ai" target="_blank" rel="noopener">@adityarya_ai</a></div>
+</div></footer>
 
   <script>
-    // Terminal playback. Each line is [kind, html]: "$" lines are typed, the rest print.
-    (function () {
-      var out = document.getElementById('term-out');
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs button'));
-      var scenes = [
-        [
-          ['$', 'hivelane-dispatch run auto "add tests for the refund flow" --capability coding --worktree --background'],
-          ['', '<span class="g">AUTO ROUTE:</span> Selected codex because it is installed and matched: coding; routing priority 80; 38% used vs claude 61%. Local effort medium.'],
-          ['', 'Started background job 20261014101702-b7c2e1 (agent: codex).'],
-          ['', '<span class="d">worktree: C:\\dev\\.hivelane-wt\\20261014101702-b7c2e1</span>']
-        ],
-        [
-          ['#', 'the Claude seat runs low halfway through a task'],
-          ['$', 'hivelane resume'],
-          ['', '<span class="w">Paused task: claude seat at 91%</span>'],
-          ['', 'Directory: C:\\dev\\api'],
-          ['', 'Can take over:'],
-          ['', '  1) codex (48% free)'],
-          ['', '  2) grok (usage unknown)'],
-          ['', '  3) cursor (usage unknown)'],
-          ['?', 'Continue with which agent? [1-3, Enter to cancel] '],
-          ['', '<span class="g">Started codex as job 20261014122508-6783ab in C:\\dev\\api.</span>']
-        ],
-        [
-          ['$', 'hivelane memory stats'],
-          ['', 'Hivelane session memory · <span class="k">307 sessions</span> (19 active), <span class="k">322 checkpoints</span>, <span class="k">220 facts</span> (0 generated), 0 pending proposals, 820.0 KB'],
-          ['#', 'any agent, any session, same memory'],
-          ['$', 'hivelane memory list --project api'],
-          ['', '[9594ef6b572346c2b0a1715851b8048c] done · codex · project: api · started: 2026-10-14T08:55:35+00:00 · ended: 2026-10-14T09:41:11+00:00 · checkpoints: 3'],
-          ['', '[b7a36c9b5906495693c686396cc2b47c] in_progress · claude · project: api · started: 2026-10-14T09:29:53+00:00 · ended: in progress · checkpoints: 1']
-        ]
-      ];
-      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var timer = null, current = 0, run = 0;
-
-      function render(lines) {
-        return lines.map(function (l) {
-          if (l[0] === '$') return '<span class="p">$</span> ' + l[1];
-          if (l[0] === '#') return '<span class="d"># ' + l[1] + '</span>';
-          if (l[0] === '?') return l[1] + '<span class="p">1</span>';
-          return l[1];
-        }).join('\n');
-      }
-      function select(i) {
-        tabs.forEach(function (t, j) { t.setAttribute('aria-selected', j === i ? 'true' : 'false'); });
-      }
-      function play(i) {
-        var my = ++run; current = i; select(i);
-        clearTimeout(timer);
-        var lines = scenes[i];
-        if (reduce) { out.innerHTML = render(lines); return; }
-        var done = [], li = 0, ci = 0;
-        function step() {
-          if (my !== run) return;
-          if (li >= lines.length) {
-            out.innerHTML = render(done) + '\n<span class="p">$</span> <span class="caret"></span>';
-            timer = setTimeout(function () { play((i + 1) % scenes.length); }, 4200);
-            return;
-          }
-          var l = lines[li];
-          if (l[0] === '$') {
-            ci++;
-            var partial = done.concat([['$', l[1].slice(0, ci)]]);
-            out.innerHTML = render(partial) + '<span class="caret"></span>';
-            if (ci >= l[1].length) { done.push(l); li++; ci = 0; timer = setTimeout(step, 380); }
-            else timer = setTimeout(step, 22);
-          } else {
-            done.push(l); li++;
-            out.innerHTML = render(done);
-            timer = setTimeout(step, l[0] === '?' ? 700 : 160);
-          }
-        }
-        step();
-      }
-      tabs.forEach(function (t, j) { t.addEventListener('click', function () { play(j); }); });
-      // Start when the terminal is on screen, so the first scene isn't missed.
-      if ('IntersectionObserver' in window) {
-        var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); play(0); } });
-        io.observe(out);
-      } else play(0);
-    })();
-
     (function () {
       var form = document.getElementById('trial');
       var msg = document.getElementById('trial-msg');
